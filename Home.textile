@@ -1,1 +1,1 @@
-Welcome to the Shimmie2--Backup- wiki!
+This is a backup site; the official shimmie repository is git://git.shishnet.org/shimmie2.git and the official bug tracker is http://trac.shishnet.org/shimmie2/
