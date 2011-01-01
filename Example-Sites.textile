@@ -1,0 +1,22 @@
+People have used shimmie for interesting things, and customised / forked it to make it their own -- here are some examples
+
+h2. Possibly Safe For Work
+
+|*Name*                                           | *Theme*          | *Images* | *Language*   |
+|"Cosplay":http://cosplay.paheal.net/post/list    | Cosplay          | 30000    | English      |
+|"Puyo Nexus":http://www.puyonexus.net/imageboard/| Puyo             | 15000    | English?     |
+|"Nanobooru":http://booru.nanochan.org/           | Anime/Misc       | 8000     | English      |
+|"Toubooru":http://toubooru.supersanctuary.net/   | Touhou           | 4900     | English      |
+|"Seems Legit":http://seemslegit.com/             | Motivator Posters| 3300     | English      |
+|"Team862 Gallery":http://lightningrobotics.com/gallery/|Robot wars  | 3000     | English      |
+|"Shimmie v2 Testbed":http://shimmie.shishnet.org/v2/|Anime + Photos | 2400     | English      |
+|"The Repository":http://pixels.seiha.org/        | Pixels           | 1800     | No comments  |
+|"The Mishimmie":http://shimmie.katawa-shoujo.com/| Katawa Shoujo    | 1500     | English      |
+
+
+h2. Definately NOT Safe For Work
+
+|*Name*                                      | *Theme*              | *Images* | *Language* |
+|"Rule34":http://rule34.paheal.net           | Rule34               | 470000   | English    |
+|"Pr0ncaps":http://pr0ncaps.com/             | Porn Screenshots     | 50000    | English    |
+|"VGBChan":http://vgb-chan.net/              | Video Game Babes     | 30000    | English    |
