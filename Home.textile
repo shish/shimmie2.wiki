@@ -15,3 +15,10 @@ Development:
 * "Trunk":http://shimmie.shishnet.org/v2/ (Live site, no public admin account)
 
 Email me if any of these get screwed up to the point of needing a clean install :3
+
+
+h3. FAQ
+
+h4. Why do my thumbnails say "Image Too Large"?
+
+PHP has a strict memory limit which is normally too small to load large images - raising the limit would fix it for a bit, but a better solution is to use ImageMagick for thumbnailing (this may need installing separately though)
