@@ -10,8 +10,8 @@ h2. Possibly Safe For Work
 |"Seems Legit":http://seemslegit.com/             | Motivator Posters| 3300     |
 |"Team862 Gallery":http://lightningrobotics.com/gallery/|Robot wars  | 3000     |
 |"Shimmie v2 Testbed":http://shimmie.shishnet.org/v2/|Anime + Photos | 2400     |
+|"The Mishimmie":http://shimmie.katawa-shoujo.com/| Katawa Shoujo    | 2100     |
 |"The Repository":http://pixels.seiha.org/        | Pixels           | 1800     |
-|"The Mishimmie":http://shimmie.katawa-shoujo.com/| Katawa Shoujo    | 1500     |
 
 
 h2. Definately NOT Safe For Work
