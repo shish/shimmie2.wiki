@@ -1,4 +1,4 @@
-Varnish makes everything better. The default behaviour of "anons see cached pages that are up to two minutes old, logged in users get fresh data" is pretty close to perfect, though you may want to increase the TTL for some pages (image lists / search results may change often, individual images not so much)
+[[Varnish]] makes everything better. The default behaviour of "anons see cached pages that are up to two minutes old, logged in users get fresh data" is pretty close to perfect, though you may want to increase the TTL for some pages (image lists / search results may change often, individual images not so much)
 
 In config.php, `define("SPEED_HAX", true);` will enable a bunch of potentially risky optimisations (the main risk being that users see out-of-date data; for example, in speed hax mode the giant tag cloud will be generated once and saved to disk, and the tag cloud will stay the same until the cached version is cleaned by hand)
 
