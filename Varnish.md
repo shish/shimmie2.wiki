@@ -51,11 +51,9 @@ sub vcl_recv {
 }
 
 sub vcl_fetch {
-        /*
-         * if the above rules deem something cacheable, and it doesn't have a TTL
-         * set in the HTTP headers, it will have a default ttl of 120s; here we
-         * override that
-         */
+        # if the above rules deem something cacheable, and it doesn't have a TTL
+        # set in the HTTP headers, it will have a default ttl of 120s; here we
+        # override that
         if (beresp.ttl == 120s && req.http.host == "rule34.paheal.net") {
                 # for users who don't take part in tagging or discussion,
                 # view pages are essentially static
