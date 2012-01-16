@@ -22,3 +22,7 @@ h3. FAQ
 h4. Why do my thumbnails say "Image Too Large"?
 
 PHP has a strict memory limit which is normally too small to load large images - raising the limit would fix it for a bit, but a better solution is to use ImageMagick for thumbnailing (this may need installing separately though)
+
+h4. Speeeeeed?
+
+Look at the [[Performance]] page
