@@ -1,6 +1,6 @@
 This is the VCL that rule34.paheal.net is using, which copes with 1500 hits/second pretty easily
 
-```vcl
+```
 backend default {
     .host = "127.0.0.1";
     .port = "81";
@@ -17,7 +17,7 @@ sub vcl_recv {
         if (req.url ~ "^/(_images|_thumbs)/") {
                 # the image name doesn't matter, but there needs to be one. Since thumbs are always
                 # thumb.jpg and images are frequently changing, let's use thumb.jpg for both
-                set req.url = regsub(req.url, "^/(_images|_thumbs)/([0-9a-f]{32})/.*", "/\1/\2/thumb.jpg");
+                set req.url = regsub(req.url, "^/(_images|_thumbs)/([0-9a-f]{32})/.*", "/\\1/\\2/thumb.jpg");
         }
 
         # ignore the UI settings cookies
