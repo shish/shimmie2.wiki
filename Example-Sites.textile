@@ -3,20 +3,17 @@ People have used shimmie for interesting things, and customised / forked it to m
 h2. Possibly Safe For Work
 
 |*Name*                                           | *Theme*          | *Images* |
-|"Cosplay":http://cosplay.paheal.net/post/list    | Cosplay          | 30000    |
-|"Puyo Nexus":http://www.puyonexus.net/imageboard/| Puyo             | 15000    |
+|"Cosplay":http://cosplay.paheal.net/post/list    | Cosplay          | 49000    |
 |"Nanobooru":http://booru.nanochan.org/           | Anime/Misc       | 8000     |
 |"Toubooru":http://toubooru.supersanctuary.net/   | Touhou           | 4900     |
-|"Seems Legit":http://seemslegit.com/             | Motivator Posters| 3300     |
-|"Team862 Gallery":http://lightningrobotics.com/gallery/|Robot wars  | 3000     |
-|"Shimmie v2 Testbed":http://shimmie.shishnet.org/v2/|Anime + Photos | 2400     |
-|"The Mishimmie":http://shimmie.katawa-shoujo.com/| Katawa Shoujo    | 2100     |
+|"Seems Legit":http://seemslegit.com/             | Motivator Posters| 3900     |
+|"Team862 Gallery":http://lightningrobotics.com/gallery/|Robot wars  | 3400     |
+|"Shimmie v2 Testbed":http://shimmie.shishnet.org/v2/|Anime + Photos | 2800     |
+|"The Mishimmie":http://shimmie.katawa-shoujo.com/| Katawa Shoujo    | 2400     |
 |"The Repository":http://pixels.seiha.org/        | Pixels           | 1800     |
 
 
 h2. Definately NOT Safe For Work
 
 |*Name*                                      | *Theme*              | *Images* |
-|"Rule34":http://rule34.paheal.net           | Rule34               | 470000   |
-|"Pr0ncaps":http://pr0ncaps.com/             | Porn Screenshots     | 50000    |
-|"VGBChan":http://vgb-chan.net/              | Video Game Babes     | 30000    |
+|"Rule34":http://rule34.paheal.net           | Rule34               | 640000   |
