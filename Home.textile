@@ -5,14 +5,8 @@ This is a pretty developer interface to the back end of "Shimmie":http://shimmie
 
 h3. Demo Installs
 
-Stable versions:
-* "2.3":http://shimmie.shishnet.org/branch_2.3/ (Admin account: demo / demo)
-* "2.2":http://shimmie.shishnet.org/branch_2.2/ (Admin account: demo / demo)
-* "2.1":http://shimmie.shishnet.org/branch_2.1/ (Admin account: demo / demo)
-* "2.0":http://shimmie.shishnet.org/branch_2.0/ (Admin account: demo / demo)
-
-Development:
-* "Trunk":http://shimmie.shishnet.org/v2/ (Live site, no public admin account)
+* "Shish's Testbed":http://shimmie.shishnet.org/v2/
+* "Public Demo":http://shimmie.shishnet.org/demo/ (Admin account: demo / demo)
 
 Email me if any of these get screwed up to the point of needing a clean install :3
 
