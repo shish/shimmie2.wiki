@@ -122,7 +122,12 @@ sub vcl_fetch {
 	}
 
 	set beresp.http.X-Cache-TTL = beresp.ttl;
-	set beresp.http.X-Cacheable = "YES: all good";
+	if (beresp.ttl == 0s) {
+                set beresp.http.X-Cacheable = "NO: yes, but TTL = 0s";
+        }
+        else {
+                set beresp.http.X-Cacheable = "YES: all good";
+        }
 
 	return (deliver);
 }
