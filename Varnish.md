@@ -27,9 +27,9 @@ sub vcl_recv {
 	}
 
 	if(req.http.Cookie) {
-		# remove ignore UI cookies
+		# ignore UI cookies
 		set req.http.Cookie = regsuball(req.http.Cookie, "(^|;\s*)([a-zA-Z_]+-hidden)=[^;]*", "");
-		# remove ignore google cookies
+		# ignore google cookies
 		set req.http.Cookie = regsuball(req.http.Cookie, "(^|;\s*)(__[a-z]+|has_js)=[^;]*", "");
 		# Remove a ";" prefix, if present.
 		set req.http.Cookie = regsub(req.http.Cookie, "^;\s*", "");
@@ -65,24 +65,28 @@ sub vcl_recv {
 }
 
 sub vcl_fetch {
-	if (beresp.status >= 500) {
+	if (beresp.status >= 400) {
 		set beresp.http.X-Cacheable = "NO: beresp.status";
 		set beresp.http.X-Cacheable-status = beresp.status;
+		set beresp.ttl = 0s;
 		return (hit_for_pass);
 	}
 
 	if (req.http.Cookie) {
         	set beresp.http.X-Cacheable = "NO: Got Session";
+		set beresp.ttl = 0s;
 	        return (hit_for_pass);
 	}
 
-	if (
-		beresp.http.Set-Cookie ||
-		beresp.http.Vary == "*"
-	) {
-		# Mark as "Hit-For-Pass" for the next 2 minutes
-		set beresp.ttl = 120 s;
-		set beresp.http.X-Cacheable = "NO: Not cacheable";
+	if (beresp.http.Set-Cookie) {
+		set beresp.http.X-Cacheable = "NO: Sets cookie";
+		set beresp.ttl = 0s;
+		return (hit_for_pass);
+	}
+
+	if (beresp.http.Vary == "*") {
+		set beresp.http.X-Cacheable = "NO: Variable content";
+		set beresp.ttl = 0s;
 		return (hit_for_pass);
 	}
 
@@ -100,6 +104,9 @@ sub vcl_fetch {
 
 		# front page is most popular for anons, update it often
 		elseif(req.url ~ "^/post/list$") {
+			set beresp.ttl = 3m;
+		}
+		elseif(req.url ~ "^/comment/list$") {
 			set beresp.ttl = 3m;
 		}
 		# first few pages are slightly less popular
@@ -122,12 +129,13 @@ sub vcl_fetch {
 	}
 
 	set beresp.http.X-Cache-TTL = beresp.ttl;
+
 	if (beresp.ttl == 0s) {
-                set beresp.http.X-Cacheable = "NO: yes, but TTL = 0s";
-        }
-        else {
-                set beresp.http.X-Cacheable = "YES: all good";
-        }
+		set beresp.http.X-Cacheable = "NO: yes, but TTL = 0s";
+	}
+	else {
+		set beresp.http.X-Cacheable = "YES: all good";
+	}
 
 	return (deliver);
 }
