@@ -20,3 +20,7 @@ PHP has a strict memory limit which is normally too small to load large images -
 h4. Speeeeeed?
 
 Look at the [[Performance]] page
+
+h4. How should I set up a testbed?
+
+[[Testbed]].
