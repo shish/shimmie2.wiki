@@ -5,11 +5,10 @@ h2. Possibly Safe For Work
 |*Name*                                           | *Theme*          | *Images* |
 |"Cosplay":http://cosplay.paheal.net/post/list    | Cosplay          | 49000    |
 |"Nanobooru":http://booru.nanochan.org/           | Anime/Misc       | 8000     |
-|"Toubooru":http://toubooru.supersanctuary.net/   | Touhou           | 4900     |
 |"Seems Legit":http://seemslegit.com/             | Motivator Posters| 3900     |
 |"Team862 Gallery":http://lightningrobotics.com/gallery/|Robot wars  | 3400     |
 |"Shimmie v2 Testbed":http://shimmie.shishnet.org/v2/|Anime + Photos | 2800     |
-|"The Mishimmie":http://shimmie.katawa-shoujo.com/| Katawa Shoujo    | 2400     |
+|"The Mishimmie":http://shimmie.katawa-shoujo.com/| Katawa Shoujo    | 2600     |
 |"The Repository":http://pixels.seiha.org/        | Pixels           | 1800     |
 
 
@@ -17,5 +16,5 @@ h2. Possibly Safe For Work
 h2. Definately NOT Safe For Work
 
 |*Name*                                      | *Theme*              | *Images* |
-|"Rule34":http://rule34.paheal.net           | Rule34               | 674000   |
-|"Ponibooru":http://ponibooru.413chan.net/   | My Little Pony       | 160000   |
+|"Rule34":http://rule34.paheal.net           | Rule34               | 710000   |
+|"Ponibooru":http://ponibooru.413chan.net/   | My Little Pony       | 200000   |
