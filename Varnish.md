@@ -23,12 +23,14 @@ sub vcl_recv {
 	if (req.url ~ "^/(_images|_thumbs)/") {
 		# the image name doesn't matter, but there needs to be one. Since thumbs are always
 		# thumb.jpg and images are frequently changing, let's use thumb.jpg for both
-		set req.url = regsub(req.url, "^/(_images|_thumbs)/([0-9a-f]{32})/.*", "/\1/\2/thumb.jpg");
+		set req.url = regsub(req.url, "^/(_images|_thumbs)/([0-9a-f]{32})/.*", "/\\1/\\2/thumb.jpg");
 	}
 
 	if(req.http.Cookie) {
 		# ignore UI cookies
-		set req.http.Cookie = regsuball(req.http.Cookie, "(^|;\s*)([a-zA-Z_]+-hidden)=[^;]*", "");
+		set req.http.Cookie = regsuball(req.http.Cookie, "(^|;\s*)(ui-[a-z-]+)=[^;]*", "");
+		# ignore ad cookies
+		set req.http.Cookie = regsuball(req.http.Cookie, "(^|;\s*)(juicy-[a-z-]+)=[^;]*", "");
 		# ignore google cookies
 		set req.http.Cookie = regsuball(req.http.Cookie, "(^|;\s*)(__[a-z]+|has_js)=[^;]*", "");
 		# Remove a ";" prefix, if present.
@@ -72,8 +74,8 @@ sub vcl_fetch {
 		return (hit_for_pass);
 	}
 
-	if (req.http.Cookie) {
-        	set beresp.http.X-Cacheable = "NO: Got Session";
+	if (req.http.Cookie ~ "shm_") {
+        	set beresp.http.X-Cacheable = "NO: Got Shimmie Cookie";
 		set beresp.ttl = 0s;
 	        return (hit_for_pass);
 	}
@@ -88,6 +90,11 @@ sub vcl_fetch {
 		set beresp.http.X-Cacheable = "NO: Variable content";
 		set beresp.ttl = 0s;
 		return (hit_for_pass);
+	}
+
+	# override the default so cache isn't 100% full of thumbs (hopefully)
+	if (req.url ~ "/_thumbs/.*") {
+		set beresp.ttl = 1h;
 	}
 
 	# if the above rules deem something cacheable, and it doesn't have a TTL
