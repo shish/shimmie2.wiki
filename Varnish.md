@@ -1,4 +1,4 @@
-This is the VCL that rule34.paheal.net is using, which copes with 1500 hits/second pretty easily
+This is the VCL that rule34.paheal.net is using, which copes with 2500 hits/second pretty easily
 
 ```
 # This is a basic VCL configuration file for varnish.  See the vcl(7)
