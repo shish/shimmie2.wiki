@@ -21,8 +21,8 @@ sub vcl_recv {
 		set req.http.host = "rule34-data-000.paheal.net";
 	}
 	if (req.url ~ "^/(_images|_thumbs)/") {
-		# the image name doesn't matter, but there needs to be one. Since thumbs are always
-		# thumb.jpg and images are frequently changing, let's use thumb.jpg for both
+		# normalise filenames - "/_images/32452/old tags.jpg" and /_images/32452/new tags.jpg"
+		# are really the same image
 		set req.url = regsub(req.url, "^/(_images|_thumbs)/([0-9a-f]{32})/.*", "/\\1/\\2/thumb.jpg");
 	}
 
@@ -55,11 +55,9 @@ sub vcl_recv {
 		}
 	}
 
-	# images and thumbs never change; in both cases these should be
-	# cachable, but on the core server memory is tight so don't
-	# cache full size images
+	# images and thumbs never change
 	if (req.url ~ "/_images/.*") {
-		return (pass);
+		return (lookup);
 	}
 	if (req.url ~ "/_thumbs/.*") {
 		return (lookup);
