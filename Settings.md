@@ -10,17 +10,17 @@ Firstly, note that the extension manager has built-in help for most of the extra
 
 ### Image Options
 * Image link: how to build the URL to images, if you have something non-standard (like a CDN)
-** $id
-** $hash_ab - first pair of characters of the hash
-** $hash_cd - second part of charactesr of the hash
-** $hash - the full hash
-** $tags
-** $base - the folder where shimmie is installed
-** $ext - filename extension
-** $size
-** $filesize
-** $filename
-** $title - site title
+    * $id
+    * $hash_ab - first pair of characters of the hash
+    * $hash_cd - second part of charactesr of the hash
+    * $hash - the full hash
+    * $tags
+    * $base - the folder where shimmie is installed
+    * $ext - filename extension
+    * $size
+    * $filesize
+    * $ilename
+    * $title - site title
 * Thumbnail link: similar to image link, but should link to the thumbnail
 * Tooltip: same format
 
