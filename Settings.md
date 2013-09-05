@@ -6,7 +6,7 @@ Firstly, note that the extension manager has built-in help for most of the extra
 * Main page: what the user should be directed to when in doubt. Default is "post/list"
 * Base URL: what should be stuck in front of each link. "./index.php?q=" is safe, setting it to the folder of your shimmie install (including http:// and server name) will make urls look nicer
 * Contact URL: for the footer, http:// or mailto:
-* Nice URLs: use eg. post/list instead of index.php?q=post/list. Needs to have mod_rewrite configured and enabled
+* Nice URLs: use eg. post/list instead of index.php?q=post/list. Needs to have mod_rewrite configured and enabled (or use [these configs](https://github.com/shish/shimmie2/wiki#how-should-i-configure-my-web-server) if you use another webserver)
 
 ### Image Options
 * Image link: how to build the URL to images, if you have something non-standard (like a CDN)
