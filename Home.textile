@@ -21,6 +21,7 @@ h4. How should I configure my web server?
 
 * [[LigHTTPD]]
 * [[Nginx]]
+* [[Apache]]
 
 h4. What do all those settings mean?
 
