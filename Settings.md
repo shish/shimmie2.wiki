@@ -19,7 +19,8 @@ Firstly, note that the extension manager has built-in help for most of the extra
     * $ext - filename extension
     * $size
     * $filesize
-    * $ilename
+    * $filename
+    * $date - the date the image was uploaded
     * $title - site title
 * Thumbnail link: similar to image link, but should link to the thumbnail
 * Tooltip: same format
