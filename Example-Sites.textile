@@ -2,19 +2,21 @@ People have used shimmie for interesting things, and customised / forked it to m
 
 h2. Possibly Safe For Work
 
-|*Name*                                           | *Theme*          | *Images* |
-|"Cosplay":http://cosplay.paheal.net/post/list    | Cosplay          | 49000    |
-|"Nanobooru":http://booru.nanochan.org/           | Anime/Misc       | 8000     |
-|"Seems Legit":http://seemslegit.com/             | Motivator Posters| 3900     |
-|"Team862 Gallery":http://lightningrobotics.com/gallery/|Robot wars  | 3400     |
-|"Shimmie v2 Testbed":http://shimmie.shishnet.org/v2/|Anime + Photos | 2800     |
-|"The Mishimmie":http://shimmie.katawa-shoujo.com/| Katawa Shoujo    | 2600     |
-|"The Repository":http://pixels.seiha.org/        | Pixels           | 1800     |
+|*Name*                                                   | *Theme*          | *Images* |
+|"Cosplay":http://cosplay.paheal.net/post/list            | Cosplay          | 49000    |
+|"Nanobooru":http://booru.nanochan.org/                   | Anime/Misc       | 8000     |
+|"Seems Legit":http://seemslegit.com/                     | Motivator Posters| 3900     |
+|"Team862 Gallery":http://lightningrobotics.com/gallery/  |Robot wars        | 3400     |
+|"Shimmie v2 Testbed":http://shimmie.shishnet.org/v2/     |Anime + Photos    | 2800     |
+|"The Mishimmie":http://shimmie.katawa-shoujo.com/        | Katawa Shoujo    | 2600     |
+|"The Repository":http://pixels.seiha.org/                | Pixels           | 1800     |
 
 
 
 h2. Definately NOT Safe For Work
 
-|*Name*                                      | *Theme*              | *Images* |
-|"Rule34":http://rule34.paheal.net           | Rule34               | 908000   |
-|"Ponibooru":http://ponibooru.413chan.net/   | My Little Pony       | 200000   |
+|*Name*                                             | *Theme*              | *Images* |
+|"Rule34":http://rule34.paheal.net                  | Rule34               | 1021948  |
+|"Ponibooru":http://ponibooru.413chan.net/          | My Little Pony       | 200000   |
+|"The Deliciousness":http://thedeliciousness.net/   | Misc.                | 2985     |
+|"Neko-Booru":http://neko-booru.com/                | Cat Girls            | unknown  |
