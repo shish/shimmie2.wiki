@@ -24,9 +24,14 @@ server {
 	rewrite "^(.*)/(.*)$ /$1/index.php?q=$2" last;
 	rewrite ^/(.*)$ /index.php?q=$1 last;
 
-	location ~ /_?(images|thumbs)/ {
-		default_type image/jpeg;
-	}
+        location ~ /_?(images|thumbs)/ {
+                default_type image/jpeg;
+                expires         30d;
+        }
+
+        location ~ /data\/cache/ {
+                expires         10d;
+        }
 
 	location ~ \.php$ {
 		default_type text/html;
