@@ -16,7 +16,7 @@ h2. Possibly Safe For Work
 h2. Definately NOT Safe For Work
 
 |*Name*                                             | *Theme*              | *Images* |
-|"Rule34":http://rule34.paheal.net                  | Rule34               | 1021948  |
+|"Rule34":http://rule34.paheal.net                  | Rule34               | 1079000  |
 |"Ponibooru":http://ponibooru.413chan.net/          | My Little Pony       | 200000   |
-|"The Deliciousness":http://thedeliciousness.net/   | Misc.                | 2985     |
+|"The Deliciousness":http://thedeliciousness.net/   | Misc.                | 3100     |
 |"Neko-Booru":http://neko-booru.com/                | Cat Girls            | unknown  |
