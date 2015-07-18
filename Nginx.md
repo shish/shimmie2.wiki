@@ -1,4 +1,5 @@
 server {
+
     listen   80 default;
     listen   [::]:80 default ipv6only=on;
 
@@ -10,7 +11,8 @@ server {
 
     index index.html index.htm index.php;
 
-    server_name nubhub.xyz;
+    server_name DOMAINNAME;
+    #If you aren't using SSL on your site, comment the next two lines out
     ssl_certificate /etc/nginx/ssl/unified.crt;
     ssl_certificate_key /etc/nginx/ssl/ssl.key;
 
