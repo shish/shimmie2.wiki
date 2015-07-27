@@ -1,3 +1,4 @@
+```nginx
 server {
 
     listen   80 default;
@@ -48,3 +49,4 @@ server {
                 include fastcgi_params;
     }
 }
+```
