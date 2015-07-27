@@ -19,4 +19,4 @@ h2. Definately NOT Safe For Work
 |"Rule34":http://rule34.paheal.net                  | Rule34               | 1079000  |
 |"Ponibooru":http://ponibooru.413chan.net/          | My Little Pony       | 200000   |
 |"The Deliciousness":http://thedeliciousness.net/   | Misc.                | 3100     |
-|"Neko-Booru":http://neko-booru.com/                | Cat Girls            | unknown  |
+|"Neko-Booru":http://neko-booru.com/                | Cat Girls            | 1500     |
