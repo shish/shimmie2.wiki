@@ -1,4 +1,4 @@
-```
+```nginx
 # Example lighttpd config snippet for enabling Pretty URLs.
 # You'll probably want to wrap this in a $HTTP["host"] block, so that it only
 # applies to the host that you're running Shimmie on.
