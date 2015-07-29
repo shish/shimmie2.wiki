@@ -3,15 +3,15 @@ server {
 
     listen   80 default;
     listen   [::]:80 default ipv6only=on;
-
+    #comment this line out if you're not using ssl
     listen 443 ssl;
-
+    #change these based on where your html folders are located, nginx 1.4.1 on Ubuntu is in /usr/share/nginx/html
     root        /var/www/html;
     access_log  /var/www/html/logs/access.log;
     error_log   /var/www/html/logs/error.log;
 
     index index.html index.htm index.php;
-
+    #make sure you put your server's fully qualified domain name in the server_name
     server_name DOMAINNAME;
     #If you aren't using SSL on your site, comment the next two lines out
     ssl_certificate /etc/nginx/ssl/unified.crt;
@@ -24,7 +24,7 @@ server {
     fastcgi_buffers 16 128k;
     fastcgi_read_timeout 600;
     include        fastcgi_params;
-
+    #Comment or remove all the rewrites out if you don't want to use nice URLs
     rewrite "^(.*)/_images/([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{28}).*$" /$1/images/$2/$2$3$4 break;
     rewrite "^(.*)/_thumbs/([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{28}).*$" /$1/thumbs/$2/$2$3$4 break;
     rewrite "^(.*)/(.*)\.(php|css|js|gif|png|jpg|ico|html|manifest|appcache|txt|jar)$" /$1/$2.$3 break;
