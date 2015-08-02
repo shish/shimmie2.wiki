@@ -1,9 +1,8 @@
 ```nginx
 server {
+    #listen   80 default;
 
-    listen   80 default;
-    listen   [::]:80 default ipv6only=on;
-    #comment this line out if you're not using ssl
+    #comment this line out and uncomment the line above if you're not using ssl
     listen 443 ssl;
     #change these based on where your html folders are located, nginx 1.4.1 on Ubuntu is in /usr/share/nginx/html
     root        /var/www/html;
@@ -48,5 +47,11 @@ server {
                 fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
                 include fastcgi_params;
     }
+}
+#comment or delete everything after this if you're not using ssl
+server {
+       listen         80;
+       server_name    SERVERNAME;
+       return         301 https://$server_name$request_uri;
 }
 ```
