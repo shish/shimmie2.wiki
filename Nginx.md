@@ -1,20 +1,36 @@
 ```nginx
 server {
-    #listen   80 default;
 
-    #comment this line out and uncomment the line above if you're not using ssl
-    listen 443 ssl;
-    #change these based on where your html folders are located, nginx 1.4.1 on Ubuntu is in /usr/share/nginx/html
+    ####################
+    # General Settings #
+    ####################
+
+    listen 443 default ssl spdy;
+
     root        /var/www/html;
     access_log  /var/www/html/logs/access.log;
     error_log   /var/www/html/logs/error.log;
 
-    index index.html index.htm index.php;
-    #make sure you put your server's fully qualified domain name in the server_name
-    server_name DOMAINNAME;
-    #If you aren't using SSL on your site, comment the next two lines out
+    server_name    DOMAINNAME;
+
+    ################
+    # TLS Settings #
+    ################
+
+    ssl_prefer_server_ciphers on;
     ssl_certificate /etc/nginx/ssl/unified.crt;
     ssl_certificate_key /etc/nginx/ssl/ssl.key;
+    add_header Strict-Transport-Security "max-age=31536000; includeSubdomains";
+    ssl_ciphers 'ECDHE-RSA-AES256-GCM-SHA384:ECDHE-RSA-AES128-GCM-SHA256';
+    ssl_dhparam /etc/nginx/ssl/dhparams.pem;
+    ssl_stapling on;
+    ssl_stapling_verify on;
+    ssl_trusted_certificate /etc/nginx/ssl/ca-certs.pem;
+    ssl_session_cache shared:SSL:10m;
+
+    ########################
+    # PHP/FastCGI Settings #
+    ########################
 
     fastcgi_index  index.php;
     fastcgi_param  SCRIPT_FILENAME /var/www/html/$fastcgi_script_name;
@@ -23,13 +39,21 @@ server {
     fastcgi_buffers 16 128k;
     fastcgi_read_timeout 600;
     include        fastcgi_params;
-    #Comment or remove all the rewrites out if you don't want to use nice URLs
+
+    #################
+    # Rewrite Rules #
+    #################
+
     rewrite "^(.*)/_images/([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{28}).*$" /$1/images/$2/$2$3$4 break;
     rewrite "^(.*)/_thumbs/([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{28}).*$" /$1/thumbs/$2/$2$3$4 break;
     rewrite "^(.*)/(.*)\.(php|css|js|gif|png|jpg|ico|html|manifest|appcache|txt|jar)$" /$1/$2.$3 break;
     rewrite "^(.*)/(.*)\?(.*)$ /$1/index.php?q=$2&$3" last;
     rewrite "^(.*)/(.*)$ /$1/index.php?q=$2" last;
     rewrite ^/(.*)$ /index.php?q=$1 last;
+
+    ##################
+    # Cache settings #
+    ##################
 
         location ~ /_?(images|thumbs)/ {
                 default_type image/jpeg;
@@ -48,10 +72,16 @@ server {
                 include fastcgi_params;
     }
 }
-#comment or delete everything after this if you're not using ssl
 server {
+
+       ##################
+       # HTTPS Redirect #
+       ##################
+
        listen         80;
-       server_name    SERVERNAME;
+       server_name    DOMAINNAME;
        return         301 https://$server_name$request_uri;
 }
 ```
+
+Replace DOMAINNAME with your server's fully qualified domain name(FQDN). If you do not wish to use TLS, comment out the TLS Settings area, and change "listen 443 default ssl spdy;" to "listen 80 default", and either comment out or remove the HTTPS redirect server block.
