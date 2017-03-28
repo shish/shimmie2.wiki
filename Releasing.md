@@ -8,8 +8,7 @@ Steps on how to produce a .zip or .tar.gz file for a 'release':
     - Development related: .git/, tests/, .gitignore, .travis.yml, .scrutinizer.yml
     - Eclipse related: .buildpath, .project
     - Composer related: composer.phar, composer.json, composer.lock
-6. Create folders: images, thumbs, data
-7. Zip/Compress
+6. Zip/Compress
 
 
 
