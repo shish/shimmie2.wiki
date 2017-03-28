@@ -5,7 +5,7 @@ Steps on how to produce a .zip or .tar.gz file for a 'release':
 - Run "composer install --no-dev"
 - Run "composer.phar dumpautoload -o"
 - Remove:
-    - Development related: .git/ folder, test/ folder, .gitignore, .travis.yml, .scrutinizer.yml
+    - Development related: .git/, test/, .gitignore, .travis.yml, .scrutinizer.yml
     - Eclipse related: .buildpath, .project
     - Composer related: composer.phar, composer.json, composer.lock
 - Create folders: images, thumbs, data
