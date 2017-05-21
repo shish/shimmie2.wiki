@@ -9,7 +9,7 @@ h2. Possibly Safe For Work
 |"The Mishimmie":http://shimmie.katawa-shoujo.com/        | Katawa Shoujo    | 2600     |
 
 
-h2. Definately NOT Safe For Work
+h2. Definitely NOT Safe For Work
 
 |*Name*                                             | *Theme*              | *Images* |
 |"Rule34":http://rule34.paheal.net                  | Rule34               | 1079000  |
