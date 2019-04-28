@@ -3,7 +3,6 @@ People have used shimmie for interesting things, and customised / forked it to m
 h2. Possibly Safe For Work
 
 |*Name*                                                   | *Theme*          | *Images* |
-|"Seems Legit":http://seemslegit.com/                     | Motivator Posters| 3900     |
 |"Team862 Gallery":http://lightningrobotics.com/gallery/  | Robot wars       | 3400     |
 |"Shimmie v2 Testbed":http://shimmie.shishnet.org/v2/     | Anime + Photos   | 2800     |
 |"The Mishimmie":http://shimmie.katawa-shoujo.com/        | Katawa Shoujo    | 2600     |
