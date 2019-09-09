@@ -2,10 +2,11 @@ People have used shimmie for interesting things, and customised / forked it to m
 
 h2. Possibly Safe For Work
 
-|*Name*                                                   | *Theme*          | *Images* |
-|"Team862 Gallery":http://lightningrobotics.com/gallery/  | Robot wars       | 3400     |
-|"Shimmie v2 Testbed":http://shimmie.shishnet.org/v2/     | Anime + Photos   | 2800     |
-|"The Mishimmie":http://shimmie.katawa-shoujo.com/        | Katawa Shoujo    | 2600     |
+|*Name*                                                   | *Theme*                      | *Images* |
+|"Team862 Gallery":http://lightningrobotics.com/gallery/  | Robot wars                   | 3400     |
+|"Shimmie v2 Testbed":http://shimmie.shishnet.org/v2/     | Anime + Photos               | 2800     |
+|"The Mishimmie":http://shimmie.katawa-shoujo.com/        | Katawa Shoujo                | 2600     |
+|"CRUGG's Image Board":https://imgb.crugg.de/             | Anime (Screenshots & Fanart) | 20       |
 
 
 h2. Definitely NOT Safe For Work
