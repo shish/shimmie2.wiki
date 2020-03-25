@@ -1,4 +1,4 @@
-# Requirements
+## Requirements
 
 - These are generally based on "whatever is in Debian Stable", because that's
   conservative without being TOO painfully out of date, and is a nice target
@@ -7,7 +7,7 @@
 - [Stable PHP](https://en.wikipedia.org/wiki/PHP#Release_history) (7.3+ as of writing)
 - GD or ImageMagick
 
-# Get the Code
+## Get the Code
 
 Two main options:
 
@@ -18,7 +18,7 @@ Two main options:
 2. Via Stable Release:
    Download the latest release under [Releases](https://github.com/shish/shimmie2/releases).
 
-# Install
+## Install
 
 1. Create a blank database
 2. Visit the install folder with a web browser
