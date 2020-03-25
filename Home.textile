@@ -1,29 +1,5 @@
-h1. Welcome to the Shimmie2 Development Site
+Most of the interesting docs are listed on the right hand side -->
 
-This is a pretty developer interface to the back end of "Shimmie":https://shimmie.shishnet.org/ development. Use this if you want to report bugs / request features / etc.
-
-
-h3. Demo Installs
+## Demo Installs
 
 * "Shish's Testbed":http://shimmie.shishnet.org/
-
-
-h3. FAQ
-
-h4. Why do my thumbnails say "Image Too Large"?
-
-PHP has a strict memory limit which is normally too small to load large images - raising the limit would fix it for a bit, but a better solution is to use ImageMagick for thumbnailing (this may need installing separately though)
-
-h4. How should I configure my web server?
-
-* [[LigHTTPD]]
-* [[Nginx]]
-* [[Apache]]
-
-h4. What do all those settings mean?
-
-See [[Settings]].
-
-h4. Speeeeeed?
-
-Look at the [[Performance]] page
