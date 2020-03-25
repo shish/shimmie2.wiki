@@ -3,8 +3,6 @@ First of all, if you are using Apache it would advisable to switch to something 
 
 PHP can be used via [FastCGI](http://www.fastcgi.com/drupal/) with either of these two servers; [PHP-FPM](http://php-fpm.org/) is the recommended PHP FastCGI interface.
 
-Furthermore, if you should probably look into running the Alternative PHP Cache module [PHP APC](http://php.net/manual/en/book.apc.php) on your server anyways.
-
 ### Varnish
 [Varnish](https://www.varnish-cache.org/) makes everything better. The default behavior of "anons see cached pages that are up to two minutes old, logged in users get fresh data" is pretty close to perfect, though you may want to increase the TTL for some pages (image lists / search results may change often, individual images not so much)
 
