@@ -1,14 +1,11 @@
 h1. Welcome to the Shimmie2 Development Site
 
-This is a pretty developer interface to the back end of "Shimmie":http://shimmie.shishnet.org/v2/ development. Use this if you want to report bugs / request features / etc. For general discussion, try "#shimmie on freenode":irc://irc.freenode.net/shimmie
+This is a pretty developer interface to the back end of "Shimmie":https://shimmie.shishnet.org/ development. Use this if you want to report bugs / request features / etc.
 
 
 h3. Demo Installs
 
-* "Shish's Testbed":http://shimmie.shishnet.org/v2/
-* "Public Demo":http://shimmie.shishnet.org/demo/ (Admin account: demo / demo)
-
-Email me if any of these get screwed up to the point of needing a clean install :3
+* "Shish's Testbed":http://shimmie.shishnet.org/
 
 
 h3. FAQ
