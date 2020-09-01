@@ -44,11 +44,11 @@ server {
     # Rewrite Rules #
     #################
 
-    rewrite "^(.*)/_images/([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{28}).*$" /$1/images/$2/$2$3$4 break;
-    rewrite "^(.*)/_thumbs/([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{28}).*$" /$1/thumbs/$2/$2$3$4 break;
-    rewrite "^(.*)/(.*)\.(php|css|js|gif|png|jpg|ico|html|manifest|appcache|txt|jar|zip)$" /$1/$2.$3 break;
-    rewrite "^(.*)/(.*)\?(.*)$ /$1/index.php?q=$2&$3" last;
-    rewrite "^(.*)/(.*)$ /$1/index.php?q=$2" last;
+    rewrite "^(.*)/_images/([0-9a-f]{2})([0-9a-f]{30}).*$" $1/data/images/$2/$2$3 break;
+    rewrite "^(.*)/_thumbs/([0-9a-f]{2})([0-9a-f]{30}).*$" $1/data/thumbs/$2/$2$3 break;
+    rewrite "^(.*)/(.*)\.(php|css|js|gif|png|jpg|ico|html|manifest|appcache|txt|jar|zip)$" $1/$2.$3 break;
+    rewrite "^(.*)/(.*)\?(.*)$ $1/index.php?q=$2&$3" last;
+    rewrite "^(.*)/(.*)$ $1/index.php?q=$2" last;
     rewrite ^/(.*)$ /index.php?q=$1 last;
 
     ##################
