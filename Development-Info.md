@@ -19,16 +19,16 @@ If a theme wants to customise how the comment list is rendered, it would
 do so by creating an override file in `themes/<theme name>/comment.theme.php`
 with contents like:
 
-```
+```php
 class CustomCommentTheme extends CommentTheme {
     public function display_comment_list(
-		array $images,
-		int $page_number,
-		int $total_pages,
-		bool $can_post
-	) {
-	    [... render the comment list however you like here ...]
-	}
+	array $images,
+	int $page_number,
+	int $total_pages,
+	bool $can_post
+    ) {
+        /* render the comment list however you like here */
+    }
 }
 ```
 
@@ -40,7 +40,7 @@ An event is a little blob of data saying "something happened", possibly
 `send_event()` function. Since events can store data, they can be used to
 return data to the extension which sent them, for example:
 
-```
+```php
 $tfe = send_event(new TextFormattingEvent($original_text));
 $formatted_text = $tfe->formatted;
 ```
@@ -52,11 +52,11 @@ An extension is something which is capable of reacting to events.
 
 There are a few global variables which are pretty essential to most extensions:
 
-* $config -- some variety of Config subclass
-* $database -- a Database object used to get raw SQL access
-* $page -- a Page to holds all the loose bits of extension output
-* $user -- the currently logged in User
-* $cache -- an optional cache for fast key / value lookups (eg Memcache)
+* `$config` -- some variety of `Config` subclass
+* `$database` -- a `Database` object used to get raw SQL access
+* `$page` -- a `Page` to hold all the loose bits of extension output
+* `$user` -- the currently logged in `User`
+* `$cache` -- an optional `Cache` for fast key / value lookups (eg Memcache)
 
 Each of these can be imported at the start of a function with eg "global $page, $user;"
 
@@ -66,10 +66,10 @@ Each of these can be imported at the start of a function with eg "global $page, 
 Here's a simple extension which listens for `PageRequestEvent`s, and each time
 it sees one, it sends out a `HelloEvent`.
 
-```
+```php
 // ext/hello/main.php
 public class HelloEvent extends Event {
-    public function __construct($username) {
+    public function __construct(string $username) {
         $this->username = $username;
     }
 }
@@ -85,10 +85,10 @@ public class Hello extends Extension {
 }
 ```
 
-```
+```php
 // ext/hello/theme.php
 public class HelloTheme extends Themelet {
-    public function display_hello($username) {
+    public function display_hello(string $username) {
         global $page;
         $h_user = html_escape($username);                     // Escape the data before adding it to the page
         $block = new Block("Hello!", "Hello there $h_user");  // HTML-safe variables start with "h_"
@@ -97,10 +97,10 @@ public class HelloTheme extends Themelet {
 }
 ```
 
-```
+```php
 // themes/mytheme/hello.theme.php
 public class CustomHelloTheme extends HelloTheme {     // CustomHelloTheme overrides HelloTheme
-    public function display_hello($username) {         // the display_hello() function is customised
+    public function display_hello(string $username) {  // the display_hello() function is customised
         global $page;
         $h_user = html_escape($username);
         $page->add_block(new Block(
@@ -120,14 +120,14 @@ ui-\* cookies are for the client-side scripts only; in some configurations
 shm-\* CSS classes are for javascript to hook into; if you're customising
 themes, be careful with these, and avoid styling them, eg:
 
-- shm-thumb = outermost element of a thumbnail
+- `shm-thumb` = outermost element of a thumbnail
    * data-tags
    * data-post-id
-- shm-toggler = click this to toggle elements that match the selector
+- `shm-toggler` = click this to toggle elements that match the selector
   * data-toggle-sel
-- shm-unlocker = click this to unlock elements that match the selector
+- `shm-unlocker` = click this to unlock elements that match the selector
   * data-unlock-sel
-- shm-clink = a link to a comment, flash the target element when clicked
+- `shm-clink` = a link to a comment, flash the target element when clicked
   * data-clink-sel
 
 
