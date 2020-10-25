@@ -20,7 +20,7 @@ Install a key / value store like memcached or redis, and then add to `shimmie.co
 
 Note that this behaviour works correctly because shimmie only sets a session cookie when a user is logged in, no cookie for anonymous users; the front-end settings cookies are prefixed with `ui-` and are then removed by a regex in the config file. If you modify shimmie to add new cookies, you'll also need to modify the Varnish config to ignore them too.
 
-[[Example default.vcl|Varnish]]
+[[Example default.vcl|Varnish 4]]
 
 
 ## Software tweaks
