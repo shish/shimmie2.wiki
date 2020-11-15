@@ -41,7 +41,7 @@ Notable behaviour changes:
 - HTML for thumbnails is cached
 
 ## CDN support
-If serving images and thumbs from a set of mirrors, one can load balance by setting eg: the image url to `http://mirror-{1,2,3}.mysite.com/_images/$hash/$id - $tags.$ext`. Shimmie will then spread the load over those three servers, using a consistent hash for distribution (consistent meaning that if you add or remove a server from the list, as many URLs as possible will stay the same)
+If serving images and thumbs from a set of mirrors, one can load balance by setting eg: the image url to `http://mirror-{a=25,b=25,c=50}.mysite.com/_images/$hash/$id - $tags.$ext`. Shimmie will then spread the load over those three servers, using a consistent hash for distribution (consistent meaning that if you add or remove a server from the list, as many URLs as possible will stay the same)
 
 ## Data Store
 Settings `WH_SPLITS` to `2` in shimmie.conf.php will store files as `images/ab/cd/...` instead of `images/ab/...`, which can reduce filesystem load when you have millions of images.
