@@ -3,6 +3,7 @@ People have used shimmie for interesting things, and customised / forked it to m
 h2. Possibly Safe For Work
 
 |*Name*                                                   | *Theme*                      | *Images* |
+|"Meme museum":https://meme.museum/  | Memes                   | 4800     |
 |"Team862 Gallery":http://lightningrobotics.com/gallery/  | Robot wars                   | 3400     |
 |"Shimmie v2 Testbed":http://shimmie.shishnet.org/v2/     | Anime + Photos               | 2800     |
 |"CRUGG's Image Board":https://imgb.crugg.de/             | Anime (Screenshots & Fanart) | 20       |
