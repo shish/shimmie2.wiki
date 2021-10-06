@@ -2,7 +2,7 @@
 - These are generally based on "whatever is in Debian Stable", because that's
   conservative without being TOO painfully out of date, and is a nice target
   for the unit test Docker build.
-- A database: PostgreSQL 11+ / MariaDB 10.3+ / SQLite 3.27+
+- A database: PostgreSQL 13+ / MariaDB 10.5+ / SQLite 3.34+
 - [Stable PHP](https://en.wikipedia.org/wiki/PHP#Release_history) (7.4+ as of writing)
 - GD or ImageMagick
 
