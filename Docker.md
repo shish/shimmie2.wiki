@@ -1,7 +1,7 @@
 If you just want to run shimmie inside docker, there's a pre-built image
 in dockerhub - `shish2k/shimmie2` - which can be used like:
 ```
-docker run -p 8000 -v /my/hard/drive:/app/data shish2k/shimmie2
+docker run -p 8000:8000 -v /my/hard/drive:/app/data shish2k/shimmie2
 ```
 
 There are various options settable with environment variables:
