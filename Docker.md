@@ -12,10 +12,10 @@ There are various options settable with environment variables:
 
 ## Build custom image
 
-If you want to build your own image from source, build it:
+If you want to build your own image from source:
 ```
 docker build -t shimmie2 .
 ```
-And then run it:
+And then:
 ```
 docker run -p 8000:8000 -v /my/hard/drive:/app/data shimmie2 -d
