@@ -3,15 +3,13 @@ People have used shimmie for interesting things, and customised / forked it to m
 h2. Possibly Safe For Work
 
 |*Name*                                                   | *Theme*                      | *Images* |
-|"Meme museum":https://meme.museum/  | Memes                   | 4800     |
-|"Team862 Gallery":http://lightningrobotics.com/gallery/  | Robot wars                   | 3400     |
-|"Shimmie v2 Testbed":http://shimmie.shishnet.org/v2/     | Anime + Photos               | 2800     |
-|"CRUGG's Image Board":https://imgb.crugg.de/             | Anime (Screenshots & Fanart) | 20       |
+|"Meme museum":https://meme.museum/                       | Memes                        | 5300     |
+|"Shimmie v2 Testbed":http://shimmie.shishnet.org/v2/     | Anime + Photos               | 2900     |
 
 
 h2. Definitely NOT Safe For Work
 
 |*Name*                                             | *Theme*              | *Images* |
-|"Rule34":http://rule34.paheal.net                  | Rule34               | 1079000  |
-|"The Deliciousness":http://thedeliciousness.net/   | Misc.                | 3100     |
-|"Neko-Booru":http://neko-booru.com/                | Cat Girls            | 1500     |
+|"Rule34":http://rule34.paheal.net                  | Rule34               | 4119000  |
+|"The Deliciousness":http://thedeliciousness.net/   | Misc.                | 3600     |
+|"Neko-Booru":http://neko-booru.com/                | Cat Girls            | 1775     |
