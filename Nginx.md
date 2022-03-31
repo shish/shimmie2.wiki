@@ -5,7 +5,8 @@ server {
     # General Settings #
     ####################
 
-    listen 443 default ssl spdy;
+    listen 443 ssl http2;
+    listen [::]:443 ssl http2;
 
     root        /var/www/html;
     access_log  /var/www/html/logs/access.log;
@@ -44,32 +45,38 @@ server {
     # Rewrite Rules #
     #################
 
-    rewrite "^(.*)/_images/([0-9a-f]{2})([0-9a-f]{30}).*$" $1/data/images/$2/$2$3 break;
-    rewrite "^(.*)/_thumbs/([0-9a-f]{2})([0-9a-f]{30}).*$" $1/data/thumbs/$2/$2$3 break;
-    rewrite "^(.*)/(.*)\.(php|css|js|gif|png|jpg|ico|html|manifest|appcache|txt|jar|zip)$" $1/$2.$3 break;
-    rewrite "^(.*)/(.*)\?(.*)$ $1/index.php?q=$2&$3" last;
-    rewrite "^(.*)/(.*)$ $1/index.php?q=$2" last;
-    rewrite ^/(.*)$ /index.php?q=$1 last;
+    # use alias instead of rewrite so nginx can determine the content-type
+    location ~ "^.*/_images/([0-9a-f]{2})([0-9a-f]{30}).*$" {
+        alias /var/www/html/data/images/$1/$1$2;
+        expires 30d;
+    }
+
+    location ~ "^.*/_thumbs/([0-9a-f]{2})([0-9a-f]{30}).*$" {
+        alias /var/www/html/data/thumbs/$1/$1$2;
+        expires 30d;
+    }
+
+    location / {
+        rewrite "^(.*)/(.*)\.(php|css|js|gif|png|jpg|ico|html|manifest|appcache|txt|jar|zip)$" $1/$2.$3 break;
+        rewrite "^(.*)/(.*)\?(.*)$ $1/index.php?q=$2&$3" last;
+        rewrite "^(.*)/(.*)$ $1/index.php?q=$2" last;
+        rewrite ^/(.*)$ /index.php?q=$1 last;
+    }
 
     ##################
     # Cache settings #
     ##################
 
-        location ~ /_?(images|thumbs)/ {
-                default_type image/jpeg;
-                expires         30d;
-        }
+    location ~ /data\/cache/ {
+        expires         10d;
+    }
 
-        location ~ /data\/cache/ {
-                expires         10d;
-        }
-
-        location ~ \.php$ {
-                try_files $uri =404;
-                fastcgi_pass unix:/var/run/php5-fpm.sock;
-                fastcgi_index index.php;
-                fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
-                include fastcgi_params;
+    location ~ \.php$ {
+        try_files $uri =404;
+        fastcgi_pass unix:/run/php/php7.4-fpm.sock; # replace with your PHP version
+        fastcgi_index index.php;
+        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        include fastcgi_params;
     }
 }
 server {
