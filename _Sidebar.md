@@ -11,7 +11,6 @@ Advanced:
 
 Developer:
 * [Development Info](https://github.com/shish/shimmie2/wiki/Development-Info)
-* [Releasing](https://github.com/shish/shimmie2/wiki/Releasing)
 
 Specific Use-Cases:
 * [Varnish 4](https://github.com/shish/shimmie2/wiki/Varnish-4)
