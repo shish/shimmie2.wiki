@@ -1,6 +1,6 @@
 ## Requirements ##
 - [Stable PHP](https://en.wikipedia.org/wiki/PHP#Release_history) (8.1+ as of writing)
-- A database: PostgreSQL 13+ / MariaDB 10.5+ / SQLite 3.34+
+- A database: PostgreSQL 14+ / MySQL 8.0+ / SQLite 3.37+
 - GD or ImageMagick
 
 ## Get the Code ##
