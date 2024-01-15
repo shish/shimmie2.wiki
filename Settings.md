@@ -12,7 +12,7 @@ Firstly, note that the extension manager has built-in help for most of the extra
 * Image link: how to build the URL to images, if you have something non-standard (like a CDN)
     * $id
     * $hash_ab - first pair of characters of the hash
-    * $hash_cd - second part of charactesr of the hash
+    * $hash_cd - second pair of characters of the hash
     * $hash - the full hash
     * $tags
     * $base - the folder where shimmie is installed
