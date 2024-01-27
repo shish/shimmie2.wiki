@@ -14,6 +14,8 @@ server {
     #access_log  /var/www/html/logs/access.log;
     #error_log   /var/www/html/logs/error.log;
 
+    client_max_body_size 11M; #adjust the limit to be at least 1MB bigger than php's post_max_size
+
     ########################
     # PHP/FastCGI Settings #
     ########################
