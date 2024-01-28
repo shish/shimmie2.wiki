@@ -37,4 +37,4 @@ new UserClass("moderator", "user", [
 
 For a list of permissions, see `core/permissions.php`
 
-In version >=2.6.2, `namespace Shimmie2;` is required to be at the top of `data/config/user-classes.conf.php`.
+In version >=2.9.2, `namespace Shimmie2;` is required to be at the top of `data/config/user-classes.conf.php`.
