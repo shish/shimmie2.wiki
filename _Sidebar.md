@@ -12,9 +12,3 @@ Advanced:
 Developer:
 * [Development Info](https://github.com/shish/shimmie2/wiki/Development-Info)
 * [Release Process](https://github.com/shish/shimmie2/wiki/Release)
-
-Specific Use-Cases:
-* [Varnish 4](https://github.com/shish/shimmie2/wiki/Varnish-4)
-* [Nginx](https://github.com/shish/shimmie2/wiki/Nginx)
-* [Apache](https://github.com/shish/shimmie2/wiki/Apache)
-* [LigHTTPD](https://github.com/shish/shimmie2/wiki/LigHTTPD)
