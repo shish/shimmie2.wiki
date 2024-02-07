@@ -20,3 +20,6 @@ Two main options:
 4. If prompted, enter the location of the database
 5. Click "Install". Hopefully you'll end up at the welcome screen; if
    not, you should be given instructions on how to fix any errors~
+
+## Webserver Integrations ##
+For integration with nginx, lighttpd, varnish, etc - see the https://github.com/shish/shimmie2-examples repository
