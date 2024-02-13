@@ -18,9 +18,9 @@ Install a key / value store like memcached or redis, and then add to `shimmie.co
 ### HTTP Cache
 [Varnish](https://www.varnish-cache.org/) makes everything better. The default behavior of "anons see cached pages that are up to two minutes old, logged in users get fresh data" is pretty close to perfect, though you may want to increase the TTL for some pages (image lists / search results may change often, individual images not so much)
 
-Note that this behaviour works correctly because shimmie only sets a session cookie when a user is logged in, no cookie for anonymous users; the front-end settings cookies are prefixed with `ui-` and are then removed by a regex in the config file. If you modify shimmie to add new cookies, you'll also need to modify the Varnish config to ignore them too.
+Note that this behaviour works correctly because shimmie only sets a session cookie when a user is logged in, no cookie for anonymous users; the front-end settings cookies are prefixed with `ui-` and are then removed by a regex in the config file. If you modify shimmie to add new cookies (or you have ads on your site, which have their own cookies), you'll also need to modify the Varnish config to ignore them too.
 
-[[Example default.vcl|Varnish 4]]
+[[Example varnish config file|https://github.com/shish/shimmie2-examples]]
 
 
 ## Software tweaks
@@ -53,3 +53,13 @@ whenever a page takes longer than the threshold to load. These traces can
 then be loaded into the chrome trace viewer (`chrome://tracing/`) and you'll
 get a breakdown of page performance by extension, event, database, and cache
 queries.
+
+## Database indexes
+
+Postgres has some advanced indexing methods which are non-portable and disabled by default, but can be handy in extreme cases:
+
+```
+CREATE EXTENSION IF NOT EXISTS pg_trgm;
+CREATE INDEX tags_tag_lower_tgrm ON tags USING gist (LOWER(tag) gist_trgm_ops);
+CREATE INDEX aliases_oldtag_lower_tgrm ON aliases USING gist (LOWER(oldtag) gist_trgm_ops);
+```
