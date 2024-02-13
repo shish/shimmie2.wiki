@@ -54,6 +54,7 @@ then be loaded into the chrome trace viewer (`chrome://tracing/`) and you'll
 get a breakdown of page performance by extension, event, database, and cache
 queries.
 
+<!--
 ## Database indexes
 
 Postgres has some advanced indexing methods which are non-portable and disabled by default, but can be handy in extreme cases:
@@ -63,3 +64,4 @@ CREATE EXTENSION IF NOT EXISTS pg_trgm;
 CREATE INDEX tags_tag_lower_tgrm ON tags USING gist (LOWER(tag) gist_trgm_ops);
 CREATE INDEX aliases_oldtag_lower_tgrm ON aliases USING gist (LOWER(oldtag) gist_trgm_ops);
 ```
+-->
