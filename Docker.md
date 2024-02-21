@@ -10,6 +10,7 @@ There are various options settable with environment variables:
 - `INSTALL_DSN` - specify a data source to install into, to skip the installer screen, eg
   `-e INSTALL_DSN="pgsql:user=shimmie;password=6y5erdfg;host=127.0.0.1;dbname=shimmie"`
 - `UPLOAD_MAX_FILESIZE=50M` - set the web-server level upload size limits (Shimmie's own filesize limits can't go any higher than whatever this is set to)
+- `MAX_FILE_UPLOADS=100` - set the web-server level limit on number of files
 
 
 ## Build custom image
