@@ -22,10 +22,6 @@ This should be automatic - next time the site is loaded, it'll see that the
 current schema is out of date, and will update it.
 
 
-# Fix any custom modifications
+# Check for any breaking changes
 
-Notable changes:
-
-- v2.10
-  - things got moved into the Shimmie2 PHP namespace to avoid conflicting with external libraries. You'll probably want to add `namespace Shimmie2;` to the top of any `.php` files that you've added on top of the base install.
-  - search functions got moved into a search class (eg `Image::find_images()` -> `Search::find_images()`)
+Release notes on https://github.com/shish/shimmie2/releases should include notes on any major changes
