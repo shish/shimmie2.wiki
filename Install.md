@@ -1,5 +1,5 @@
 ## Requirements ##
-- [Stable PHP](https://en.wikipedia.org/wiki/PHP#Release_history) (8.2+ as of writing)
+- [Stable PHP](https://www.php.net/supported-versions.php) (8.2+ as of writing)
 - A database: PostgreSQL 14+ / MySQL 8.0+ / SQLite 3.37+
 - GD or ImageMagick
 
