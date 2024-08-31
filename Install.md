@@ -1,7 +1,12 @@
 ## Requirements ##
 - [Stable PHP](https://www.php.net/supported-versions.php) (8.2+ as of writing)
-- A database: PostgreSQL 14+ / MySQL 8.0+ / SQLite 3.37+
-- GD or ImageMagick
+- A database, any of:
+  - SQLite 3.37+ (simplest - recommended for small or medium installs with tens of users and thousands of posts)
+  - PostgreSQL 14+ (most scalable - recommended for large sites with thousands of users and millions of posts)
+  - MySQL 8.0+ (if that's all your web host offers)
+- An image thumbnailing tool, any of:
+  - ImageMagick (recommended)
+  - GD (if that's all your web host offers)
 
 ## Get the Code ##
 Two main options:
