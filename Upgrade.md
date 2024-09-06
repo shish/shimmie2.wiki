@@ -25,3 +25,13 @@ current schema is out of date, and will update it.
 # Check for any breaking changes
 
 Release notes on https://github.com/shish/shimmie2/releases should include notes on any major changes
+
+## Upcoming breaking changes
+
+* Load balancing
+  * Algorithm changed from `Flexihash` (because that library hasn't been updated in years, and isn't php8.4 compatible) to Weighted Rendezvous Hashing (Which is much simpler, better at balancing, and almost as fast)
+* Themes
+  * Lots of places switched from string-concatenation to MicroHTML. If you have custom themes, they may need updating - the quick and dirty way is to wrap your HTML strings in `rawHTML(...)`
+  * Theme overrides changed from `CustomFooTheme` to `MyThemeFooTheme` (eg the danbooru2 override for `FooTheme` is `Danbooru2FooTheme`)
+  * Common elements (thumbnail, paginator) moved from Themelet to `CommonElementsTheme`, which can be overridden in the normal way, with `MyThemeCommonElementsTheme`
+  * Each theme's custom `Page` should now be named `MyThemePage` and inherit from `Page`
