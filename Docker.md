@@ -38,7 +38,7 @@ and then `mytheme` should show up as an option in the Board Config
 Eg
 
 ```
-docker run -p 8000:8000 -v /home/shish/shimmie/database:/app/data -v /home/shish/shimmie/theme:/app/themes/mytheme shish2k/shimmie2
+docker run -p 8000:8000 -v /home/shish/website/database:/app/data -v /home/shish/website/theme:/app/themes/mytheme shish2k/shimmie2
 ```
 
 
