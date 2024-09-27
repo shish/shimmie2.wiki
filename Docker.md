@@ -41,6 +41,16 @@ Eg
 docker run -p 8000:8000 -v /home/shish/shimmie/database:/app/data -v /home/shish/shimmie/theme:/app/themes/mytheme shish2k/shimmie2
 ```
 
+
+## Adding custom extensions
+
+Similar to themes, eg
+```
+-v /my/folder/with/extension:/app/ext/myext
+```
+And then `myext` should show up in the Extension Manager page
+
+
 ## Run with external database
 
 SQLite typically handles tends of users and tens of thousands of images pretty easily, and keeps sysadmin work very minimal. If you're dealing with hundreds of users or hundreds of thousands of images, you might want a more heavyweight database, in which case we'd recommend using postgresql. To run shimmie and postgres as a pair, you can use `docker compose` with a `docker-compose.yml` file like so:
