@@ -20,7 +20,7 @@ Two main options:
 
 ## Install ##
 1. Create an empty database (skip if using SQLite)
-2. Start a PHP server at the project root directory: `php -S localhost:9000`
+2. Start a PHP server at the project root directory: `php -S localhost:9000 tests/router.php`
 3. Open http://localhost:9000/ in a web browser
 4. If prompted, enter the location of the database
 5. Click "Install". Hopefully you'll end up at the welcome screen; if
