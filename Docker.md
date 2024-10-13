@@ -54,8 +54,8 @@ And then `myext` should show up in the Extension Manager page
 ## Run with external database
 
 SQLite typically handles tends of users and tens of thousands of images pretty easily, and keeps sysadmin work very minimal. If you're dealing with hundreds of users or hundreds of thousands of images, you might want a more heavyweight database, in which case we'd recommend using postgresql. To run shimmie and postgres as a pair, you can use `docker compose` with a `docker-compose.yml` file like so:
+
 ```yaml
-version: "3"
 services:
   sql:
     image: postgres:15-alpine
@@ -68,7 +68,7 @@ services:
     volumes:
       - ./db:/var/lib/postgresql/data
   shimmie:
-    image: shish2k/shimmie2:latest
+    image: shish2k/shimmie2:2
     container_name: shimmie
     restart: unless-stopped
     environment:
@@ -77,7 +77,9 @@ services:
       POSTGRES_PASSWORD: shimmie
       INSTALL_DSN: "pgsql:user=shimmie;password=shimmie;host=sql;dbname=shimmie"
     ports:
-      - 8001:8000
+      - 8000:8000
     volumes:
       - ./data:/app/data
+      - ./theme:/app/themes/mysitetheme
+      - ./ext:/app/ext/mysiteext
 ```
