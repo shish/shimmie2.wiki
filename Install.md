@@ -1,5 +1,5 @@
 ## Requirements ##
-- [Stable PHP](https://www.php.net/supported-versions.php) (8.2+ as of writing)
+- ["Actively Supported" PHP](https://www.php.net/supported-versions.php) (8.3+ as of writing)
 - A database, any of:
   - SQLite 3.37+ (simplest - recommended for small or medium installs with tens of users and thousands of posts)
   - PostgreSQL 14+ (most scalable - recommended for large sites with thousands of users and millions of posts)
