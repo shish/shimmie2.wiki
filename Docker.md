@@ -71,6 +71,7 @@ services:
     image: shish2k/shimmie2:2
     container_name: shimmie
     restart: unless-stopped
+    tty: true
     environment:
       POSTGRES_HOST: sql
       POSTGRES_USER: shimmie
