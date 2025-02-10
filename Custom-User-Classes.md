@@ -30,4 +30,4 @@ new UserClass("moderator", "user", [
 ]);
 ```
 
-For a list of permissions, see `core/permissions.php`
+For a list of permissions, see [`core/permissions.php`](https://github.com/shish/shimmie2/blob/main/core/permissions.php)
