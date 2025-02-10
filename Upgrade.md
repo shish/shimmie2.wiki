@@ -26,8 +26,10 @@ current schema is out of date, and will update it.
 
 Release notes on https://github.com/shish/shimmie2/releases should include notes on any major changes
 
-## Upcoming breaking changes
+## Upcoming breaking changes in 2.12
 
+* Extensions
+  * Removed `global $user_config;` and `UserConfig::get_for_user($id);` -- use `$user->get_config();` instead
 * Load balancing
   * Algorithm changed from `Flexihash` (because that library hasn't been updated in years, and isn't php8.4 compatible) to Weighted Rendezvous Hashing (Which is much simpler, better at balancing, and almost as fast)
 * Themes
