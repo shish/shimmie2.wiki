@@ -30,6 +30,7 @@ Release notes on https://github.com/shish/shimmie2/releases should include notes
 
 * Extensions
   * Removed `global $user_config;` and `UserConfig::get_for_user($id);` -- use `$user->get_config();` instead
+  * Avatar support is no longer built-in to `User`, we now have multiple avatar providers to choose from
 * Load balancing
   * Algorithm changed from `Flexihash` (because that library hasn't been updated in years, and isn't php8.4 compatible) to Weighted Rendezvous Hashing (Which is much simpler, better at balancing, and almost as fast)
 * Themes
