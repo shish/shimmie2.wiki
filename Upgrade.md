@@ -32,8 +32,10 @@ Release notes on https://github.com/shish/shimmie2/releases should include notes
   * `SPEED_HAX` system config is removed, there's now a `SpeedHax` extension with user-space settings
   * `STATSD_HOST` system config is removed, statsd is configured with regular user-space settings
 * Extensions
-  * Removed `global $user_config;` and `UserConfig::get_for_user($id);` -- use `$user->get_config();` instead
   * Avatar support is no longer built-in to `User`, we now have multiple avatar providers to choose from
+* Development
+  * Removed `global $user_config;` and `UserConfig::get_for_user($id);` -- use `$user->get_config();` instead
+  * Removed `SCORE_LOG_*` constants in favour of the `Shimmie2\LogLevel` enum
 * Load balancing
   * Algorithm changed from `Flexihash` (because that library hasn't been updated in years, and isn't php8.4 compatible) to Weighted Rendezvous Hashing (Which is much simpler, better at balancing, and almost as fast)
 * Themes
