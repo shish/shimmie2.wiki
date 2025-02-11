@@ -28,8 +28,6 @@ Release notes on https://github.com/shish/shimmie2/releases should include notes
 
 ## Upcoming breaking changes in 2.12
 
-* Requirements
-  * Minimum PHP is now 8.3
 * Configuration
   * `SPEED_HAX` system config is removed, there's now a `SpeedHax` extension with user-space settings
   * `STATSD_HOST` system config is removed, statsd is configured with regular user-space settings
