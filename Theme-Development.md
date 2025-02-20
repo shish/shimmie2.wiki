@@ -18,6 +18,7 @@ do so by creating an override file in `themes/<theme name>/comment.theme.php`
 with contents like:
 
 ```php
+// themes/theme_name/comment.theme.php
 class ThemeNameCommentTheme extends CommentTheme {
     public function display_comment_list(
 	array $images,
