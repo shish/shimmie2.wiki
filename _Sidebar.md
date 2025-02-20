@@ -11,5 +11,7 @@ Advanced:
 * [Custom User Classes](https://github.com/shish/shimmie2/wiki/Custom-User-Classes)
 
 Developer:
-* [Development Info](https://github.com/shish/shimmie2/wiki/Development-Info)
+* [Theme Development](https://github.com/shish/shimmie2/wiki/Theme-Development)
+* [Extension Development](https://github.com/shish/shimmie2/wiki/Extension-Development)
+* [Misc Development](https://github.com/shish/shimmie2/wiki/Development-Info)
 * [Release Process](https://github.com/shish/shimmie2/wiki/Release)
