@@ -31,10 +31,10 @@ Release notes on https://github.com/shish/shimmie2/releases should include notes
 * Configuration
   * `SPEED_HAX` system config is removed, there's now a `SpeedHax` extension with user-space settings
   * `STATSD_HOST` system config is removed, statsd is configured with regular user-space settings
-* Extensions
   * Avatar support is no longer built-in to `User`, we now have multiple avatar providers to choose from
 * Development
   * Total overhaul of the Board Config / User Config pages - settings should now all be defined in `config.php` files
+  * Major overhaul of the Permission system - permissions should now be defined in `permissions.php` files
   * Removed `global $user_config;` and `UserConfig::get_for_user($id);` -- use `$user->get_config();` instead
   * Removed `SCORE_LOG_*` constants in favour of the `Shimmie2\LogLevel` enum
 * Load balancing
