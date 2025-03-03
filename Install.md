@@ -2,7 +2,6 @@
 - ["Actively Supported" PHP](https://www.php.net/supported-versions.php) (8.3+ as of writing)
 - A database, any of:
   - SQLite 3.37+ (simplest - recommended for small or medium installs with tens of users and thousands of posts)
-    - Caveat if you plan on using [Cyrillic](https://en.wikipedia.org/wiki/Cyrillic_script), [Greek](https://en.wikipedia.org/wiki/Greek_alphabet), [Coptic](https://en.wikipedia.org/wiki/Coptic_alphabet), [Armenian](https://en.wikipedia.org/wiki/Armenian_alphabet), [Glagolitic](https://en.wikipedia.org/wiki/Glagolitic_script), [Adlam](https://en.wikipedia.org/wiki/Adlam_alphabet), [Warang Citi](https://en.wikipedia.org/wiki/Warang_Citi), [Garay](https://en.wikipedia.org/wiki/Garay_alphabet), [Zaghawa](https://en.wikipedia.org/wiki/Zaghawa_script), [Osage](https://en.wikipedia.org/wiki/Osage_alphabet), [Vithkuqi](https://en.wikipedia.org/wiki/Vithkuqi_alphabet), or [Deseret](https://en.wikipedia.org/wiki/Deseret_alphabet) scripts - SQLite treats these alphabets as case-sensitive.
   - PostgreSQL 14+ (most scalable - recommended for large sites with thousands of users and millions of posts)
   - MySQL 8.0+ (if that's all your web host offers)
 - An image thumbnailing tool, any of:
