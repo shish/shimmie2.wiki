@@ -28,11 +28,15 @@ Release notes on https://github.com/shish/shimmie2/releases should include notes
 
 ## Upcoming breaking changes in 2.12
 
+* Dropped features
+  * No more support for PHP 8.1
+  * Removed the half-implemented Hellban system - it didn't work reliably, and it made other things worse - if anybody _really_ wants this, feel free to open a feature request
 * Configuration
-  * `SPEED_HAX` system config is removed, there's now a `SpeedHax` extension with user-space settings
+  * `SPEED_HAX` system config is removed; the various things it enabled are now "advanced" board-config settings
   * `STATSD_HOST` system config is removed, statsd is configured with regular user-space settings
   * Avatar support is no longer built-in to `User`, we now have multiple avatar providers to choose from
 * Development
+  * Total re-organisation of files in `core/` to have one file per PHP class - it's not quite PSR-4 (the whole app is a single namespace spread across many folders), but it's going in that direction
   * Total overhaul of the Board Config / User Config pages - settings should now all be defined in `config.php` files
   * Major overhaul of the Permission system - permissions should now be defined in `permissions.php` files
   * Removed `global $user_config;` and `UserConfig::get_for_user($id);` -- use `$user->get_config();` instead
