@@ -35,10 +35,22 @@ Release notes on https://github.com/shish/shimmie2/releases should include notes
   * `SPEED_HAX` system config is removed; the various things it enabled are now "advanced" Board Config settings
   * `STATSD_HOST` system config is removed, statsd is configured with regular Board Config settings
   * Avatar support is no longer built-in to `User`, we now have multiple avatar providers to choose from
+    * "Gravatar" is the provider used in all versions of Shimmie so far, if you just want to carry on like before, enable this extension
+    * Instead, or in addition, there is now an extension to set cropped parts of posts as avatars
+    * Both can be enabled at the same time -- if the user has a post avatar, that'll be shown; else if they have an email address configured, a gravatar will be shown; else the avatar slot will be empty
 * Development
-  * Total re-organisation of files in `core/` to have one file per PHP class - it's not quite PSR-4 (the whole app is a single namespace spread across many folders), but it's going in that direction
-  * Total overhaul of the Board Config / User Config pages - settings should now all be defined in `config.php` files
-  * Major overhaul of the Permission system - permissions should now be defined in `permissions.php` files
+  * Total re-organisation of files in `core/`
+    * One file per PHP class - it's not quite PSR-4 (the whole app is a single namespace spread across many folders), but it's going in that direction
+    * Various random unorganised functions got put into classes, eg `is_bot()` became `Network::is_bot()`, `log_error()` became `Log::error()`
+    * Folders in 2.12 mostly map to files in 2.11 - eg the one giant "search.php" is now several medium-sized files in a "search" folder
+    * Test classes live next to their tested classes
+  * Total overhaul of the Board Config / User Config pages
+    * Settings should now all be defined in `config.php` files for each extension
+  * Major overhaul of the Permission system
+    * Permissions should now be defined in `permissions.php` files for each extension
+    * The old gigantic `Permissions` class got broken into many pieces, eg `Permissions::CREATE_COMMENT` is now `CommentPermission::CREATE_COMMENT`
+    * Permission IDs (the strings used to uniquely identify a permission) are mostly unchanged
+    * (Work in progress) `UserClass`es and `Permission`s are stored in the database rather than in `user-classes.conf.php`
   * Removed `global $user_config;` and `UserConfig::get_for_user($id);` -- use `$user->get_config();` instead
   * Removed `SCORE_LOG_*` constants in favour of the `Shimmie2\LogLevel` enum
   * `Extension` / `ExtensionInfo` / etc classes are now grouped by `const KEY = "extension_id";` instead of by class name
