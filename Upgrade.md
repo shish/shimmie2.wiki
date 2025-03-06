@@ -32,8 +32,8 @@ Release notes on https://github.com/shish/shimmie2/releases should include notes
   * No more support for PHP 8.1
   * Removed the half-implemented Hellban system - it didn't work reliably, and it made other things worse - if anybody _really_ wants this, feel free to open a feature request
 * Configuration
-  * `SPEED_HAX` system config is removed; the various things it enabled are now "advanced" board-config settings
-  * `STATSD_HOST` system config is removed, statsd is configured with regular user-space settings
+  * `SPEED_HAX` system config is removed; the various things it enabled are now "advanced" Board Config settings
+  * `STATSD_HOST` system config is removed, statsd is configured with regular Board Config settings
   * Avatar support is no longer built-in to `User`, we now have multiple avatar providers to choose from
 * Development
   * Total re-organisation of files in `core/` to have one file per PHP class - it's not quite PSR-4 (the whole app is a single namespace spread across many folders), but it's going in that direction
