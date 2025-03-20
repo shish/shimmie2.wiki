@@ -38,6 +38,8 @@ Release notes on https://github.com/shish/shimmie2/releases should include notes
     * "Gravatar" is the provider used in all versions of Shimmie so far, if you just want to carry on like before, enable this extension
     * Instead, or in addition, there is now an extension to set cropped parts of posts as avatars
     * Both can be enabled at the same time -- if the user has a post avatar, that'll be shown; else if they have an email address configured, a gravatar will be shown; else the avatar slot will be empty
+* Themes
+  * The `Page $page` parameter has been dropped from a bunch of theme functions - themes should now consistently use the `$page` global
 * Development
   * Total re-organisation of files in `core/`
     * One file per PHP class - it's not quite PSR-4 (the whole app is a single namespace spread across many folders), but it's going in that direction
