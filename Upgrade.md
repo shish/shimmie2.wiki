@@ -58,6 +58,7 @@ Release notes on https://github.com/shish/shimmie2/releases should include notes
   * `Extension` / `ExtensionInfo` / etc classes are now grouped by `const KEY = "extension_id";` instead of by class name
 * Load balancing
   * Algorithm changed from `Flexihash` (because that library hasn't been updated in years, and isn't php8.4 compatible) to Weighted Rendezvous Hashing (Which is much simpler, better at balancing, and almost as fast)
+  * `$page->set_redirect($url)` now implies `mode=REDIRECT`; `$page->set_data(...)` implies `mode=DATA`, etc
 * Themes
   * Lots of places switched from string-concatenation to MicroHTML. If you have custom themes, they may need updating - the quick and dirty way is to wrap your HTML strings in `rawHTML(...)`
   * Theme overrides changed from `CustomFooTheme` to `MyThemeFooTheme` (eg the danbooru2 override for `FooTheme` is `Danbooru2FooTheme`)
