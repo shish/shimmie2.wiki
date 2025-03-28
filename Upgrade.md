@@ -39,6 +39,7 @@ Release notes on https://github.com/shish/shimmie2/releases should include notes
     * Instead, or in addition, there is now an extension to set cropped parts of posts as avatars
     * Both can be enabled at the same time -- if the user has a post avatar, that'll be shown; else if they have an email address configured, a gravatar will be shown; else the avatar slot will be empty
 * Theme development
+  * Theme classes should now have a `const KEY = "extension_id";` to connect them to the extension with the same ID
   * The `Page $page` parameter has been dropped from a bunch of theme functions - themes should now consistently use the `Ctx::$page` global
   * Lots of places switched from string-concatenation to MicroHTML. If you have custom themes, they may need updating - the quick and dirty way is to wrap your HTML strings in `\MicroHTML\rawHTML(...)`
   * Theme overrides changed from `CustomFooTheme` to `MyThemeFooTheme` (eg the danbooru2 override for `FooTheme` is `Danbooru2FooTheme`)
@@ -56,7 +57,7 @@ Release notes on https://github.com/shish/shimmie2/releases should include notes
   * Removed `global $user_config;` and `UserConfig::get_for_user($id);` -- use `$user->get_config();` instead
   * Removed `SCORE_LOG_*` constants in favour of the `Shimmie2\LogLevel` enum
   * `Extension` / `ExtensionInfo` / etc classes are now grouped by `const KEY = "extension_id";` instead of by class name
-  * `$page->set_redirect($url)` now implies `mode=REDIRECT`; `$page->set_data(...)` implies `mode=DATA`, etc
+  * `$page->set_redirect($url)` now implies `mode=REDIRECT`; `$page->set_data(...)` implies `mode=DATA`, etc - no need to manually call `$page->set_mode(...)` unless you're doing something weird
 * Core development
   * Total re-organisation of files in `core/`
     * One file per PHP class - it's not quite PSR-4 (the whole app is a single namespace spread across many folders), but it's going in that direction
