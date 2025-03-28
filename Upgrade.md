@@ -49,6 +49,7 @@ Release notes on https://github.com/shish/shimmie2/releases should include notes
   * global variables deprecated in favour of a Context class - for quick compatibility, replace eg `global $database;` with `$database = Ctx::$database`
   * Total overhaul of the Board Config / User Config pages
     * Settings should now all be defined in `config.php` files for each extension
+    * `$config->get_{int|string|...}()` functions replaced with a single `$config->get()` whose type depends on which config variable is being fetched
   * Major overhaul of the Permission system
     * Permissions should now be defined in `permissions.php` files for each extension
     * The old gigantic `Permissions` class got broken into many pieces, eg `Permissions::CREATE_COMMENT` is now `CommentPermission::CREATE_COMMENT`
