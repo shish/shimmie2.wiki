@@ -32,12 +32,14 @@ Release notes on https://github.com/shish/shimmie2/releases should include notes
   * No more support for PHP 8.1
   * Removed the half-implemented Hellban system - it didn't work reliably, and it made other things worse - if anybody _really_ wants this, feel free to open a feature request
 * Configuration
+  * User permissions are more easily configurable, in particular a database-based class system is available (as an extension)
   * `SPEED_HAX` system config is removed; the various things it enabled are now "advanced" Board Config settings
   * `STATSD_HOST` system config is removed, statsd is configured with regular Board Config settings
   * Avatar support is no longer built-in to `User`, we now have multiple avatar providers to choose from
     * "Gravatar" is the provider used in all versions of Shimmie so far, if you just want to carry on like before, enable this extension
     * Instead, or in addition, there is now an extension to set cropped parts of posts as avatars
     * Both can be enabled at the same time -- if the user has a post avatar, that'll be shown; else if they have an email address configured, a gravatar will be shown; else the avatar slot will be empty
+  * CAPTCHA support is now added with extensions (eg, the ReCaptcha extension). If a captcha extension is enabled, then captchas will be added around the site, and specific user classes can skip them based on class permissions.
 * Theme development
   * Theme classes should now have a `const KEY = "extension_id";` to connect them to the extension with the same ID
   * The `Page $page` parameter has been dropped from a bunch of theme functions - themes should now consistently use the `Ctx::$page` global
