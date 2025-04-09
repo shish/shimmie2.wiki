@@ -9,9 +9,10 @@ There are various options settable with environment variables:
 - `UID=1000` / `GID=1000` - which user ID to run as
 - `INSTALL_DSN` - specify a data source to install into, to skip the installer screen, eg
   - `-e INSTALL_DSN="pgsql:user=shimmie;password=6y5erdfg;host=127.0.0.1;dbname=shimmie"`
-- `PHP_INI_*` set php.ini variables, eg
+- `PHP_INI_*` set php.ini variables (using `_DOT_` because environment variables can't have dots), eg
   - `PHP_INI_UPLOAD_MAX_FILESIZE=50M` - set the web-server level upload size limits (Shimmie's own filesize limits can't go any higher than whatever this is set to)
   - `PHP_INI_MAX_FILE_UPLOADS=100` - set the web-server level limit on number of files
+  - `PHP_INI_OPCACHE_DOT_JIT=tracing` - enable JIT
 
 
 ## Build custom image
