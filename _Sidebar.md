@@ -8,7 +8,6 @@ Advanced:
 * [Settings](https://github.com/shish/shimmie2/wiki/Settings)
 * [Performance](https://github.com/shish/shimmie2/wiki/Performance)
 * [Advanced Config](https://github.com/shish/shimmie2/wiki/Advanced-Config)
-* [Custom User Classes](https://github.com/shish/shimmie2/wiki/Custom-User-Classes)
 
 Developer:
 * [Theme Development](https://github.com/shish/shimmie2/wiki/Theme-Development)
