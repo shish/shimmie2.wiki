@@ -54,7 +54,7 @@ And then `myext` should show up in the Extension Manager page
 
 ## Run with external database
 
-SQLite typically handles tens of users and thousands of posts pretty easily, and keeps sysadmin work very minimal. If you're dealing with thousands of users or millions of posts, you might want a more heavyweight database, in which case we'd recommend using postgresql. To run shimmie and postgres as a pair, you can use `docker compose` with a `docker-compose.yml` file like so:
+SQLite typically handles tens of users and thousands of posts pretty easily, and keeps sysadmin work very minimal. If you're dealing with thousands of users or millions of posts, you might want a more heavyweight database, in which case we'd recommend using postgresql. To run shimmie and postgres as a pair, you can use `docker compose` with a `compose.yml` file like so:
 
 ```yaml
 services:
