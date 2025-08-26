@@ -6,7 +6,6 @@ Basics:
 
 Advanced:
 * [Performance](https://github.com/shish/shimmie2/wiki/Performance)
-* [Advanced Config](https://github.com/shish/shimmie2/wiki/Advanced-Config)
 
 Developer:
 * [Theme Development](https://github.com/shish/shimmie2/wiki/Theme-Development)
