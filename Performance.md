@@ -24,27 +24,13 @@ Note that this behaviour works correctly because shimmie only sets a session coo
 
 
 ## Software tweaks
-Setting `SPEED_HAX` to `true` in `shimmie.conf.php` will make a bunch of changes which reduce the correctness of the software and increase admin workload for the sake of speed. You almost certainly don't want to set this, but if you do (eg you're trying to run a site with 10,000 concurrent users on a single server), it can be a huge help.
-
-Notable behaviour changes:
-
-- Database schema upgrades are no longer automatic; you'll need to run `php index.php db-upgrade` from the CLI each time you update the code.
-- Mapping from Events to Extensions is cached - you'll need to delete `data/cache/shm_event_listeners.php` after each code change, and after enabling or disabling any extensions.
-- Tag lists (eg alphabetic, popularity, map) are cached and you'll need to delete them manually when you feel like it
-- Anonymous users can only search for 3 tags at once
-- We only show the first 500 pages of results for any query, except for the most simple (no tags, or one positive tag)
-- We only ever show the first 5,000 results for complex queries
-- Only comments from the past 24 hours show up in /comment/list
-- Web crawlers are blocked from creating too many nonsense searches
-- The first 10 pages in the index get extra caching
-- RSS is limited to 10 pages
-- HTML for thumbnails is cached
+Board Config -> Advanced will show a bunch of extra settings which can make things faster at the expense of cutting down on the heavier features (for example, only showing the first 500 pages of search results, instead of all results)
 
 ## CDN support
 If serving images and thumbs from a set of mirrors, one can load balance by setting eg: the image url to `http://mirror-{a=25,b=25,c=50}.mysite.com/_images/$hash/$id - $tags.$ext`. Shimmie will then spread the load over those three servers, using a consistent hash for distribution (consistent meaning that if you add or remove a server from the list, as many URLs as possible will stay the same)
 
 ## Data Store
-Settings `WH_SPLITS` to `2` in shimmie.conf.php will store files as `images/ab/cd/...` instead of `images/ab/...`, which can reduce filesystem load when you have millions of images.
+Settings `WH_SPLITS` to `2` in shimmie.conf.php will store files as `images/ab/cd/...` instead of `images/ab/...`, which can reduce filesystem load when you have millions of images. Note that if you use this setting, you'll need to update the webserver config to match (or if using the docker image, just restart the container and it will automatically reconfigure the internal webserver)
 
 ## Profiling
 If you want to help make the software itself as fast as possible, a good starting place is to see what's slow right now: `define()`'ing `TRACE_FILE` to a filename and `TRACE_THRESHOLD` to a number
