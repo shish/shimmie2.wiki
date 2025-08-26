@@ -5,7 +5,6 @@ Basics:
 * [Upgrade](https://github.com/shish/shimmie2/wiki/Upgrade)
 
 Advanced:
-* [Settings](https://github.com/shish/shimmie2/wiki/Settings)
 * [Performance](https://github.com/shish/shimmie2/wiki/Performance)
 * [Advanced Config](https://github.com/shish/shimmie2/wiki/Advanced-Config)
 
