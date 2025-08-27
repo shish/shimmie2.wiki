@@ -46,11 +46,50 @@ class MakeTextBoldConfig extends ConfigGroup
 
 There are a few global variables which are pretty essential to most extensions:
 
-* `Ctx::$config` -- some variety of `Config` subclass
-* `Ctx::$database` -- a `Database` object used to get raw SQL access
-* `Ctx::$page` -- a `Page` to hold all the loose bits of extension output
-* `Ctx::$user` -- the currently logged in `User`
-* `Ctx::$cache` -- an optional `Cache` for fast key / value lookups (eg Memcache)
+### `Ctx::$config` -- some variety of `Config` subclass
+```php
+Ctx::$config->get(MakeTextBoldConfig::FONT_SIZE);  // Get a config value
+```
+
+### `Ctx::$database` -- a `Database` object used to get raw SQL access
+```php
+Ctx::$database->execute(...);
+Ctx::$database->get_all(...);
+Ctx::$database->get_row(...);
+Ctx::$database->get_col(...);
+Ctx::$database->get_one(...);
+```
+
+### `Ctx::$page` -- a `Page` to hold all the loose bits of extension output
+```php
+// For rendering a web page
+Ctx::$page->set_title(...);
+Ctx::$page->add_block(...);
+Ctx::$page->flash("Hello world!");
+
+// To output specific data
+Ctx::$page->set_data(MimeType::JSON, json_encode($data));
+
+// To redirect to a different URL
+Ctx::$page->set_redirect(make_link("post/list"));
+```
+
+### `Ctx::$user` -- the currently logged in `User`
+```php
+// Get basic info
+Ctx::$user->id;
+Ctx::$user->name;
+
+// Check if a user has permission to perform a certain action
+Ctx::$user->can(IndexPermission::BIG_SEARCH);
+```
+
+### `Ctx::$cache` -- an optional `Cache` for fast key / value lookups (eg Memcache)
+```php
+Ctx::$cache->set("foo", "bar");
+Ctx::$cache->get("foo");
+Ctx::$cache->delete("foo");
+```
 
 
 # The Hello World Extension
