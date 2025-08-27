@@ -11,5 +11,5 @@ h2. Definitely NOT Safe For Work
 
 |*Name*                                                     | *Theme*                    | *Images*  |
 |"Rule34":http://rule34.paheal.net                          | Rule34                     | 7 000 000 |
-|"Soyjak booru":https://booru.soy/                          | Memes                      |    20 000 |
+|"Soyjak booru":https://booru.soy/                          | Memes                      |   130 000 |
 
