@@ -32,14 +32,16 @@ If serving images and thumbs from a set of mirrors, one can load balance by sett
 
 
 ## Data Store
-Settings `WH_SPLITS` to `2` in shimmie.conf.php will store files as `images/ab/cd/...` instead of `images/ab/...`, which can reduce filesystem load when you have millions of images. Note that if you use this setting, you'll need to update the webserver config to match (or if using the docker image, just restart the container and it will automatically reconfigure the internal webserver)
+Setting `define("WH_SPLITS", 2);` in `shimmie.conf.php` will store files as `images/ab/cd/...` instead of `images/ab/...`, which can reduce filesystem load when you have millions of images. Note that if you use this setting, you'll need to update the webserver config to match (or if using the docker image, just restart the container and it will automatically reconfigure the internal webserver)
 
 
 ## Profiling
-If you want to help make the software itself as fast as possible, a good starting place is to see what's slow right now: `define()`'ing `TRACE_FILE` to a filename and `TRACE_THRESHOLD` to a number
+If you want to help make the software itself as fast as possible, a good
+starting place is to see what's slow right now: `define()`'ing `TRACE_FILE`
+to a filename and `TRACE_THRESHOLD` to a number
 of seconds will result in JSON event traces being dumped into that file
 whenever a page takes longer than the threshold to load. These traces can
-then be loaded into the chrome trace viewer (`chrome://tracing/`) and you'll
+then be loaded into the [Perfetto](https://ui.perfetto.dev/) and you'll
 get a breakdown of page performance by extension, event, database, and cache
 queries.
 
