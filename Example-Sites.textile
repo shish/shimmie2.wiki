@@ -2,16 +2,15 @@ People have used shimmie for interesting things, and customised / forked it to m
 
 h2. Possibly Safe For Work
 
-|*Name*                                                   | *Theme*                      | *Images* |
-|"Meme museum":https://meme.museum/                       | Memes                        | 5500     |
-|"Wandering Inn Fanworks":https://fanworks.wanderinginn.com| Fanart for The Wandering Inn| 5222  |
-|"Shimmie v2 Testbed":http://shimmie.shishnet.org/     | Anime + Photos               | 3000     |
+|*Name*                                                     | *Theme*                      | *Images* |
+|"Shimmie v2 Testbed":http://shimmie.shishnet.org/          | Anime + Photos               | 3000     |
+|"Meme museum":https://meme.museum/                         | Memes                        | 5500     |
+|"Wandering Inn Fanworks":https://fanworks.wanderinginn.com | Fanart for The Wandering Inn | 5000     |
 
 
 h2. Definitely NOT Safe For Work
 
-|*Name*                                             | *Theme*              | *Images* |
-|"Rule34":http://rule34.paheal.net                  | Rule34               | 4 140 000  |
-|"Soyjak booru":https://booru.soy/ | Memes | 20 000 |
-|"The Deliciousness":http://thedeliciousness.net/   | Misc.                | 3600     |
-|"Neko-Booru":http://neko-booru.com/                | Cat Girls            | 1775     |
+|*Name*                                                     | *Theme*                    | *Images*  |
+|"Rule34":http://rule34.paheal.net                          | Rule34                     | 7 000 000 |
+|"Soyjak booru":https://booru.soy/                          | Memes                      |    20 000 |
+
