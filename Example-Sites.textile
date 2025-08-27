@@ -4,7 +4,6 @@ h2. Possibly Safe For Work
 
 |*Name*                                                     | *Theme*                      | *Images* |
 |"Shimmie v2 Testbed":http://shimmie.shishnet.org/          | Anime + Photos               | 3000     |
-|"Meme museum":https://meme.museum/                         | Memes                        | 5500     |
 |"Wandering Inn Fanworks":https://fanworks.wanderinginn.com | Fanart for The Wandering Inn | 5000     |
 
 
