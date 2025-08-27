@@ -1,3 +1,7 @@
+# Check for any breaking changes
+
+Release notes on https://github.com/shish/shimmie2/releases should include notes on any major changes
+
 # Get the new code
 
 ## From Git
@@ -22,10 +26,6 @@ dependencies are in place and up-to-date via `composer install`.
 This should be automatic - next time the site is loaded, it'll see that the
 current schema is out of date, and will update it.
 
-
-# Check for any breaking changes
-
-Release notes on https://github.com/shish/shimmie2/releases should include notes on any major changes
 
 # 2.12 work-in-progress release notes
 
