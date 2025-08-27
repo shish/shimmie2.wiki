@@ -1,3 +1,12 @@
+# Themes
+
+For creating custom themes, see the [[Theme Development]] page
+
+# Extensions
+
+For creating custom extensions, see the [[Extension Development]] page
+
+# Other Odds & Ends
 ## Cookies
 
 `shm-*` CSS classes are for javascript to hook into; if you're customising themes, be careful with these, and avoid styling them, eg:
