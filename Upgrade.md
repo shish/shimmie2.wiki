@@ -2,8 +2,9 @@
 
 ## From Git
 
-If you got shimmie from `git`, then `git pull` should fetch the latest code
-(`git checkout main` then `git pull` if you're on an old non-main branch).
+Either one of:
+* `git checkout branch-2.11 && git pull` -- pull the latest stable code
+* `git checkout main && git pull` -- pull the latest in-development code
 
 Once the new Shimmie code is ready, you'll need to make sure all the
 dependencies are in place and up-to-date via `composer install`.
@@ -11,9 +12,9 @@ dependencies are in place and up-to-date via `composer install`.
 
 ## From .zip
 
-If you got shimmie from one of the .zip downloads, you'll need to download
-new code, extract it, then copy across the `data` folder from the old install
-into the new one.
+* download the new .zip
+* extract it
+* copy the `data` folder across from the old install into the new one
 
 
 # Update database schema
@@ -26,14 +27,29 @@ current schema is out of date, and will update it.
 
 Release notes on https://github.com/shish/shimmie2/releases should include notes on any major changes
 
-## Upcoming breaking changes in 2.12
+# 2.12 work-in-progress release notes
 
-* Dropped features
-  * No more support for PHP 8.1
-  * Removed the half-implemented Hellban system - it didn't work reliably, and it made other things worse - if anybody _really_ wants this, feel free to open a feature request
+## Dropped features
+* No more support for PHP 8.1
+* Removed the half-implemented Hellban system - it didn't work reliably, and it made other things worse - if anybody _really_ wants this, feel free to open a feature request
+
+## Major new features
+* Far more extensive configuration system
+* Far more extensive permissions system
+* Far more extensive CLI interface (`php index.php list`)
+* Several new extensions (bone quality, handle audio, post descriptions, ratings blur, robots.txt, terms & conditions, tombstones)
+
+## Major changed features
+* Instead of trying to handle _all_ media formats, the default image/video/audio handlers only handle web-standard formats
+  * There are new "image++" and "video++" handlers, which will convert to web-standard formats at upload time
+  * "Convert format at upload time" behaviour removed from the transcode extensions
+* Avatars split out of core, into separate "Gravatar" and "Post Avatars" extensions
+* CAPTCHA split out of core, into separate "ReCaptcha" an "Simple Captcha" extensions
+* Click-to-zoom split out of core, into separate "Zoom to Fit" and "Zoom to Click" extensions
+
+## Compatibility notes
 * Configuration
-  * User permissions are more easily configurable, in particular a database-based class system is available (as an extension)
-  * `SPEED_HAX` system config is removed; the various things it enabled are now "advanced" Board Config settings
+  * `SPEED_HAX` system config is removed; the various things it enabled are now part of the regular Board Config settings (Under the "Advanced" option)
   * `STATSD_HOST` system config is removed, statsd is configured with regular Board Config settings
   * Avatar support is no longer built-in to `User`, we now have multiple avatar providers to choose from
     * "Gravatar" is the provider used in all versions of Shimmie so far, if you just want to carry on like before, enable this extension
