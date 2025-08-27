@@ -41,7 +41,7 @@ starting place is to see what's slow right now: `define()`'ing `TRACE_FILE`
 to a filename and `TRACE_THRESHOLD` to a number
 of seconds will result in JSON event traces being dumped into that file
 whenever a page takes longer than the threshold to load. These traces can
-then be loaded into the [Perfetto](https://ui.perfetto.dev/) and you'll
+then be loaded into [Perfetto](https://ui.perfetto.dev/) and you'll
 get a breakdown of page performance by extension, event, database, and cache
 queries.
 
