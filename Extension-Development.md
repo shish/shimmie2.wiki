@@ -46,13 +46,11 @@ class MakeTextBoldConfig extends ConfigGroup
 
 There are a few global variables which are pretty essential to most extensions:
 
-* `$config` -- some variety of `Config` subclass
-* `$database` -- a `Database` object used to get raw SQL access
-* `$page` -- a `Page` to hold all the loose bits of extension output
-* `$user` -- the currently logged in `User`
-* `$cache` -- an optional `Cache` for fast key / value lookups (eg Memcache)
-
-Each of these can be imported at the start of a function with eg "global $page, $user;"
+* `Ctx::$config` -- some variety of `Config` subclass
+* `Ctx::$database` -- a `Database` object used to get raw SQL access
+* `Ctx::$page` -- a `Page` to hold all the loose bits of extension output
+* `Ctx::$user` -- the currently logged in `User`
+* `Ctx::$cache` -- an optional `Cache` for fast key / value lookups (eg Memcache)
 
 
 # The Hello World Extension
@@ -69,10 +67,12 @@ public class HelloEvent extends Event {
 }
 
 public class Hello extends Extension {
+    public const KEY = "hello";                                // A unique ID for this extension
+
     public function onPageRequest(PageRequestEvent $event) {   // Every time a page request is sent
-        global $user;                                          // Look at the global "currently logged in user" object
-        send_event(new HelloEvent($user->name));               // Broadcast a signal saying hello to that user
+        send_event(new HelloEvent(Ctx::$user->name));          // Broadcast a signal saying hello to that user
     }
+
     public function onHello(HelloEvent $event) {               // When the "Hello" signal is received
         $this->theme->display_hello($event->username);         // Display a message on the web page
     }
@@ -83,9 +83,8 @@ public class Hello extends Extension {
 // ext/hello/theme.php
 public class HelloTheme extends Themelet {
     public function display_hello(string $username) {
-        global $page;
         $block = new Block("Hello!", DIV("Hello there $username"));
-        $page->add_block($block);
+        Ctx::$page->add_block($block);
     }
 }
 ```
@@ -94,8 +93,7 @@ public class HelloTheme extends Themelet {
 // themes/my_theme/hello.theme.php
 public class MyThemeHelloTheme extends HelloTheme {     // MyThemeHelloTheme overrides HelloTheme
     public function display_hello(string $username) {   // the display_hello() function is customised
-        global $page;
-        $page->add_block(new Block(
+        Ctx::$page->add_block(new Block(
             "Hello!",
             DIV("Hello there $username, look at my snazzy custom theme!")
         );
