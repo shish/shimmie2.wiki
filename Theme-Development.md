@@ -21,10 +21,10 @@ with contents like:
 // themes/theme_name/comment.theme.php
 class ThemeNameCommentTheme extends CommentTheme {
     public function display_comment_list(
-	array $images,
-	int $page_number,
-	int $total_pages,
-	bool $can_post
+        array $images,
+        int $page_number,
+        int $total_pages,
+        bool $can_post
     ) {
         /* render the comment list however you like here */
     }
