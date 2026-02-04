@@ -18,6 +18,7 @@ An extension is something which is capable of reacting to events.
 ```php
 // ext/make_text_bold/main.php
 class MakeTextBold extends Extension {
+    #[EventListener]
     public function onTextFormatting(TextFormattingEvent $event) {
         $event->formatted = "<b>" . $event->formatted . "</b>";
     }
@@ -108,10 +109,12 @@ public class HelloEvent extends Event {
 public class Hello extends Extension {
     public const KEY = "hello";                                // A unique ID for this extension
 
+    #[EventListener]
     public function onPageRequest(PageRequestEvent $event) {   // Every time a page request is sent
         send_event(new HelloEvent(Ctx::$user->name));          // Broadcast a signal saying hello to that user
     }
 
+    #[EventListener]
     public function onHello(HelloEvent $event) {               // When the "Hello" signal is received
         $this->theme->display_hello($event->username);         // Display a message on the web page
     }
