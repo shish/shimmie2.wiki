@@ -65,6 +65,8 @@ current schema is out of date, and will update it.
   * Each theme's custom `Page` should now be named `MyThemePage` and inherit from `Page`
 * Extension Development
   * global variables deprecated in favour of a Context class - for quick compatibility, replace eg `global $database;` with `$database = Ctx::$database`
+  * Event listener functions (`onXyz(XyzEvent $event) {...}`) now use the `#[EventListener]` attribute for metadata like event priority
+    * `Extension::get_priority()` removed
   * Total overhaul of the Board Config / User Config pages
     * Settings should now all be defined in `config.php` files for each extension
     * `$config->get_{int|string|...}()` functions replaced with a single `$config->get()` whose type depends on which config variable is being fetched
