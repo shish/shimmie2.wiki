@@ -29,3 +29,4 @@ current schema is out of date, and will update it.
 # Incoming Breaking Changes in the dev branch
 
 * `data-*` attributes on the BODY tag (eg `data-userclass`) have been moved to the HTML tag
+* Big rework of the Exception hierarchy, getting rid of a bunch of per-extension Exceptions and using the more generic UserError / ServerError subclasses
