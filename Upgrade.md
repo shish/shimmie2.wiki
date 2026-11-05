@@ -30,3 +30,4 @@ current schema is out of date, and will update it.
 
 * `data-*` attributes on the BODY tag (eg `data-userclass`) have been moved to the HTML tag
 * Big rework of the Exception hierarchy, getting rid of a bunch of per-extension Exceptions and using the more generic UserError / ServerError subclasses
+* In DataHandler extensions, create_thumb now returns `void` - throw an exception if things aren't working
