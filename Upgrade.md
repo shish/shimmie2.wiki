@@ -25,3 +25,7 @@ dependencies are in place and up-to-date via `composer install`.
 
 This should be automatic - next time the site is loaded, it'll see that the
 current schema is out of date, and will update it.
+
+# Incoming Breaking Changes in the dev branch
+
+* `data-*` attributes on the BODY tag (eg `data-userclass`) have been moved to the HTML tag
