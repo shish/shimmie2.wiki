@@ -7,7 +7,7 @@ Release notes on https://github.com/shish/shimmie2/releases should include notes
 ## From Git
 
 Either one of:
-* `git checkout branch-2.11 && git pull` -- pull the latest stable code
+* `git checkout branch-2.12 && git pull` -- pull the latest stable code
 * `git checkout main && git pull` -- pull the latest in-development code
 
 Once the new Shimmie code is ready, you'll need to make sure all the
